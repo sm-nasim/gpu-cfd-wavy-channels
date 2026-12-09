@@ -82,12 +82,6 @@ A finite-element flow and heat-transfer solver written from scratch that runs **
    - GPU tangent sensitivities (`J dU/ds = −∂R/∂s`), within 0.3–1.5% of brute-force re-solves.
    - An optimizer at fixed pumping power.
 
-| Validation | GPU speed-up |
-|---|---|
-| ![validation](results/presentation/fig_validation_pair.png) | ![speed-up](results/presentation/fig_speedup.png) |
-| **Stability of the published flows** | **Real flow vs published flow** |
-| ![stability](results/report_figures/fig_stability.png) | ![asymmetric](results/report_figures/fig_asym_all.png) |
-
 ![Case I contours](results/report_figures/fig_caseI_contours.png)
 *Case I, α = 0.6, Re = 200: the published symmetric flow (a, c) and the stable asymmetric flow found on the GPU (b, d).*
 
