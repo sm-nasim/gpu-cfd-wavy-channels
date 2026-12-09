@@ -11,7 +11,6 @@
 
 A finite-element flow and heat-transfer solver written from scratch that runs **entirely on an NVIDIA GPU**. We validated it against a published COMSOL study and then used its speed for analyses that study did not do: stability of the steady flows, the flow that actually occurs, second-law checks and design gradients at equal pumping power.
 
-*Author: SM Nasim Uddin.*
 
 <p align="center"><img src="results/presentation/flow_symmetry_breaking.gif" width="85%"><br>
 <em>GPU time integration (Case I, α = 0.6, Re = 200): the published symmetric flow breaks symmetry and settles into a stable asymmetric flow with 11% more heat transfer.</em></p>
