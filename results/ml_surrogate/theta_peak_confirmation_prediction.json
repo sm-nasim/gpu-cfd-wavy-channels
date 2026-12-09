@@ -1,0 +1,8 @@
+{
+  "delta_L": 1.0,
+  "power_hat": 3375000.0,
+  "target": "theta_peak",
+  "prediction": 0.014762847413768224,
+  "posterior_std": 0.0004911560440506054,
+  "training_points": 15
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 25,
+  "growth": -0.5030535805036339,
+  "omega": 2.4424906541753444e-15,
+  "energy_fraction_downstream_x20": 0.996228552950115,
+  "symmetric_fraction": 0.00020396407884236092
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 50,
+  "growth": -0.1727464301659074,
+  "omega": 7.850192623015082e-17,
+  "energy_fraction_downstream_x20": 0.9935388165539574,
+  "symmetric_fraction": 0.0004211814633091993
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 75,
+  "growth": -0.058226389300951004,
+  "omega": 2.6645352591003757e-15,
+  "energy_fraction_downstream_x20": 0.9933574334583933,
+  "symmetric_fraction": 0.0008052458589476836
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 100,
+  "growth": 0.0030185195668730874,
+  "omega": 3.128608483393691e-13,
+  "energy_fraction_downstream_x20": 0.9938905680589069,
+  "symmetric_fraction": 0.009010761606841753
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 125,
+  "growth": 0.043855087952856635,
+  "omega": 3.192567645755586e-17,
+  "energy_fraction_downstream_x20": 0.9945246854098638,
+  "symmetric_fraction": 0.001057423200047853
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 150,
+  "growth": 0.0737615931019067,
+  "omega": 1.5543122344752192e-15,
+  "energy_fraction_downstream_x20": 0.9950636208649785,
+  "symmetric_fraction": 0.0013182238470514005
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 25,
+  "growth": -0.3262057146632482,
+  "omega": 3.219646771412954e-15,
+  "energy_fraction_downstream_x20": 0.9918459755669844,
+  "symmetric_fraction": 0.00047008656119551024
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 50,
+  "growth": -0.021292481818943804,
+  "omega": 4.220872039530464e-17,
+  "energy_fraction_downstream_x20": 0.9920823921909925,
+  "symmetric_fraction": 0.004215610537883716
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 75,
+  "growth": 0.07781557566077385,
+  "omega": 8.044098720461079e-11,
+  "energy_fraction_downstream_x20": 0.9943247637338966,
+  "symmetric_fraction": 0.0025269710187363625
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 100,
+  "growth": 0.1444480900778803,
+  "omega": 1.3224759742746646e-17,
+  "energy_fraction_downstream_x20": 0.9957966296162735,
+  "symmetric_fraction": 0.012268729172727004
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 125,
+  "growth": 0.1895204609461804,
+  "omega": 1.3405943022348765e-12,
+  "energy_fraction_downstream_x20": 0.9966001317308865,
+  "symmetric_fraction": 0.017434807512792413
+ },
+ {
+  "length": 25.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 150,
+  "growth": 0.21751166552431928,
+  "omega": 2.8621549574836536e-13,
+  "energy_fraction_downstream_x20": 0.9970666490421499,
+  "symmetric_fraction": 0.020589546708937128
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 25,
+  "growth": -0.5046217268540542,
+  "omega": 1.3389289676979388e-13,
+  "energy_fraction_downstream_x20": 0.9999983150788885,
+  "symmetric_fraction": 6.640759777508774e-06
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 50,
+  "growth": -0.17664420324569868,
+  "omega": 3.277042430668183e-16,
+  "energy_fraction_downstream_x20": 0.9983741673901018,
+  "symmetric_fraction": 0.00011103819662432093
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 75,
+  "growth": -0.06768581304961616,
+  "omega": 8.622035550492563e-17,
+  "energy_fraction_downstream_x20": 0.9959331490501483,
+  "symmetric_fraction": 0.00048784832793648773
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 100,
+  "growth": -0.016617557686736673,
+  "omega": 1.4167240393049424e-17,
+  "energy_fraction_downstream_x20": 0.9951678265199853,
+  "symmetric_fraction": 0.004350268095032371
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 125,
+  "growth": 0.01056711846683888,
+  "omega": 3.3306690738754696e-16,
+  "energy_fraction_downstream_x20": 0.9954034228946744,
+  "symmetric_fraction": 0.0038942600950528745
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.5,
+  "Re": 150,
+  "growth": 0.025857237881844273,
+  "omega": 2.1094237467877974e-15,
+  "energy_fraction_downstream_x20": 0.9960426553341326,
+  "symmetric_fraction": 0.002303826745948018
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 25,
+  "growth": -0.32623382957579256,
+  "omega": 1.9208147957914473e-15,
+  "energy_fraction_downstream_x20": 0.9957738133700662,
+  "symmetric_fraction": 0.00018649394188072395
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 50,
+  "growth": -0.022019844518496492,
+  "omega": 8.881784197001252e-16,
+  "energy_fraction_downstream_x20": 0.9927431034649935,
+  "symmetric_fraction": 0.007274827975323287
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 75,
+  "growth": 0.05135376993340994,
+  "omega": 4.989924680136715e-18,
+  "energy_fraction_downstream_x20": 0.9947027005878059,
+  "symmetric_fraction": 0.0019381963746282348
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 100,
+  "growth": 0.07137044538553507,
+  "omega": 1.2212453270876722e-15,
+  "energy_fraction_downstream_x20": 0.9968111493141055,
+  "symmetric_fraction": 0.02234849455523396
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 125,
+  "growth": 0.07570042914202797,
+  "omega": 1.6653345369377348e-15,
+  "energy_fraction_downstream_x20": 0.998118454759616,
+  "symmetric_fraction": 0.14465616986955224
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "Re": 150,
+  "growth": 0.08616641691148619,
+  "omega": 2.429857558151063e-18,
+  "energy_fraction_downstream_x20": 0.9983175201077746,
+  "symmetric_fraction": 0.2730498806667389
+ }
+]

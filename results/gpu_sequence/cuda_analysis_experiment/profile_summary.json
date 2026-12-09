@@ -1,0 +1,7 @@
+{
+  "analysis_calls": 16,
+  "host_seconds_in_analysis": 0.48469811,
+  "host_profile_seconds": 10.209061096000038,
+  "cases_passed": 7,
+  "scope": "Forward always policy with warmup and startup"
+}

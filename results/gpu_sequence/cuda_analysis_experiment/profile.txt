@@ -1,0 +1,35 @@
+Wed Nov 18 03:03:41 2026    results/gpu_sequence/cuda_analysis_experiment/cached_always.prof
+
+         637847 function calls (618281 primitive calls) in 10.209 seconds
+
+   Ordered by: cumulative time
+   List reduced from 3024 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    636/1    0.008    0.000   10.210   10.210 {built-in method builtins.exec}
+        1    0.000    0.000   10.210   10.210 src/benchmark_sequence_solver.py:1(<module>)
+        1    0.001    0.001    9.844    9.844 src/benchmark_sequence_solver.py:159(main)
+        2    0.004    0.002    8.275    4.137 src/benchmark_sequence_solver.py:94(execute)
+       16    0.001    0.000    6.092    0.381 src/benchmark_sequence_solver.py:70(correction)
+       16    0.384    0.024    6.088    0.381 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/cupyx/scipy/sparse/linalg/_iterative.py:90(gmres)
+       56    5.089    0.091    5.425    0.097 {method 'get' of 'cupy._core.core._ndarray_base' objects}
+       32    0.000    0.000    5.420    0.169 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/cupy/__init__.py:826(asnumpy)
+        8    0.018    0.002    2.009    0.251 src/benchmark_sequence_solver.py:55(factor)
+        8    0.000    0.000    1.493    0.187 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/cupyx/scipy/sparse/linalg/_solve.py:721(spilu)
+        8    0.000    0.000    1.310    0.164 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py:438(spilu)
+        8    1.308    0.164    1.308    0.164 {built-in method scipy.sparse.linalg._dsolve._superlu.gstrf}
+        7    0.000    0.000    1.177    0.168 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/scipy/sparse/linalg/_dsolve/linsolve.py:134(spsolve)
+        7    1.177    0.168    1.177    0.168 {built-in method scipy.sparse.linalg._dsolve._superlu.gssv}
+   762/48    0.004    0.000    0.555    0.012 <frozen importlib._bootstrap>:1349(_find_and_load)
+   721/14    0.003    0.000    0.554    0.040 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+   571/16    0.001    0.000    0.552    0.034 <frozen importlib._bootstrap_external>:993(exec_module)
+   692/24    0.002    0.000    0.551    0.023 <frozen importlib._bootstrap>:911(_load_unlocked)
+  1726/28    0.002    0.000    0.549    0.020 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        8    0.000    0.000    0.497    0.062 /home/exouser/GPU_Projects/GPU/Project/src/cuda_cached_ilu.py:52(__init__)
+       16    0.000    0.000    0.495    0.031 /home/exouser/GPU_Projects/GPU/Project/src/cuda_cached_ilu.py:14(__init__)
+       16    0.485    0.030    0.485    0.030 {built-in method cupy_backends.cuda.libs.cusparse.spSM_analysis}
+       13    0.000    0.000    0.385    0.030 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/cupy/cuda/compiler.py:624(_compile_module_with_cache)
+       13    0.001    0.000    0.385    0.030 /home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib64/python3.12/site-packages/cupy/cuda/compiler.py:655(_compile_with_cache_cuda)
+       13    0.361    0.028    0.361    0.028 {method 'load' of 'cupy.cuda.function.Module' objects}
+
+

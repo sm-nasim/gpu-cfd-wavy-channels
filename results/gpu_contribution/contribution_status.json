@@ -1,0 +1,24 @@
+{
+  "status": "PASS numerical verification; local hybrid GPU performance measured",
+  "main_contribution": "Custom persistent sparse Metal kernels, guarded coefficient compression, and a residual-based preconditioner rebuild policy on actual CFD systems.",
+  "novelty_scope": "Application-specific implementation/ablation; not an invention of mixed precision or preconditioner reuse.",
+  "cases_per_sequence": 7,
+  "repeats": 3,
+  "forward_policy_time_reduction_percent": 29.881852435408142,
+  "forward_policy_speedup_vs_always_GPU": 1.4261643165612925,
+  "CPU_adaptive_time_over_Metal_adaptive_time": 0.9365901176494292,
+  "Metal_adaptive_vs_CPU_direct_scope": "Direct CPU reference timings are retained separately; no whole-CFD GPU acceleration is established.",
+  "max_solution_relative_error": 3.0303408318916804e-10,
+  "max_original_system_residual": 1.542200401594072e-09,
+  "compressed_CSR_storage_reduction_percent": 23.946188208626808,
+  "half_storage_kernel_time_reduction_percent": 21.575335579262056,
+  "kernel_median_seconds": {
+    "float32": 2.433333247608971e-05,
+    "float16": 1.9083334336755797e-05
+  },
+  "GPU_precision_guard_manufactured_test_pass": true,
+  "scope_Metal": "GPU sparse matvec only; CPU Krylov/ILU and float64 residuals; timings include both.",
+  "CUDA_Jetstream2_status": "Prepared, not run: instance SSH destination/login unavailable.",
+  "timing_scope": "Per sequence includes configuration/transfers, probes, factors, corrections and verification; excludes input loading, row equilibration, reference solves and GPU server/JIT startup.",
+  "CPU_CFD_background_jobs_during_final_timing": false
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Actual fixed-heat upstream channel matrices; nearby Re and larger jumps; fixed mesh/topology.",
+  "systems": [
+    "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re120_200x32/thermal_system"
+  ]
+}

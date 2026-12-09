@@ -1,0 +1,52 @@
+{
+  "backend": "cpu",
+  "intercept": -0.1819586622542658,
+  "slope": 3.303145845141956,
+  "calibration_sha256": "8c940298b7db7288490d7669012fcc33a9ae5d5b4097504c89e287d381b6c42b",
+  "calibration_pairs": [
+    {
+      "Re": 105.0,
+      "defect": 0.1396259140534404,
+      "work_ratio": 1.0,
+      "fresh_steps": 8,
+      "stale_steps": 8
+    },
+    {
+      "Re": 110.0,
+      "defect": 0.1877456890330142,
+      "work_ratio": 1.5,
+      "fresh_steps": 8,
+      "stale_steps": 12
+    },
+    {
+      "Re": 160.0,
+      "defect": 1.0084060823214533,
+      "work_ratio": 7.875,
+      "fresh_steps": 8,
+      "stale_steps": 63
+    },
+    {
+      "Re": 165.0,
+      "defect": 1.180430141419833,
+      "work_ratio": 10.375,
+      "fresh_steps": 8,
+      "stale_steps": 83
+    },
+    {
+      "Re": 250.0,
+      "defect": 2.9097321272514596,
+      "work_ratio": 77.375,
+      "fresh_steps": 8,
+      "stale_steps": 619
+    },
+    {
+      "Re": 120.0,
+      "defect": 0.26756956820224104,
+      "work_ratio": 2.5,
+      "fresh_steps": 8,
+      "stale_steps": 20
+    }
+  ],
+  "predictor": "exp(intercept + slope*log(1+defect)), clipped to [1,12]",
+  "decision": "Rebuild if predicted added correction time exceeds recent fresh setup time"
+}

@@ -1,0 +1,167 @@
+{
+ "gpu": "GRID A100X-10C, 10240 MiB",
+ "cmd": [
+  "/home/exouser/GPU_Projects/GPU/Project/.venv-hpc/bin/python",
+  "-u",
+  "/home/exouser/GPU_Projects/GPU/Project/src/fem_reference_solver.py",
+  "--layout",
+  "III",
+  "--alpha",
+  "0.4",
+  "--nx",
+  "400",
+  "--ny",
+  "64",
+  "--re",
+  "400",
+  "--sweep",
+  "--thermal-order",
+  "2",
+  "--inlet-profile",
+  "parabolic",
+  "--graded-transitions",
+  "--streamline-length",
+  "area",
+  "--flow-backend",
+  "cuda-reuse",
+  "--thermal-backend",
+  "cuda",
+  "--out",
+  "/home/exouser/GPU_Projects/GPU/Project/runs/prototype_demo_run"
+ ],
+ "seconds": 78.30372524599989,
+ "log": [
+  [
+   7.525806425000155,
+   "Re=5 Newton 0: 2.003e-01 -> 3.815e-03, step=1"
+  ],
+  [
+   9.512489837999965,
+   "Re=5 Newton 1: 3.815e-03 -> 1.184e-07, step=1"
+  ],
+  [
+   11.546022964999793,
+   "Re=5 Newton 2: 1.184e-07 -> 7.591e-14, step=1"
+  ],
+  [
+   12.12061285999971,
+   "Re=5 converged in 3 steps; residual=7.591e-14"
+  ],
+  [
+   14.182889482999599,
+   "Re=25 Newton 0: 2.345e-01 -> 1.201e-02, step=1"
+  ],
+  [
+   16.187313311999787,
+   "Re=25 Newton 1: 1.201e-02 -> 2.634e-05, step=1"
+  ],
+  [
+   18.301665498999682,
+   "Re=25 Newton 2: 2.634e-05 -> 3.659e-10, step=1"
+  ],
+  [
+   18.860999025999263,
+   "Re=25 converged in 3 steps; residual=3.659e-10"
+  ],
+  [
+   20.913260771999376,
+   "Re=50 Newton 0: 3.903e-02 -> 2.509e-03, step=1"
+  ],
+  [
+   22.92149716499989,
+   "Re=50 Newton 1: 2.509e-03 -> 5.311e-06, step=1"
+  ],
+  [
+   24.897764864999772,
+   "Re=50 Newton 2: 5.311e-06 -> 8.447e-11, step=1"
+  ],
+  [
+   25.507479027000045,
+   "Re=50 converged in 3 steps; residual=8.447e-11"
+  ],
+  [
+   27.564181863000158,
+   "Re=100 Newton 0: 2.318e-02 -> 1.922e-03, step=1"
+  ],
+  [
+   29.587101752999843,
+   "Re=100 Newton 1: 1.922e-03 -> 8.454e-06, step=1"
+  ],
+  [
+   31.633019678999517,
+   "Re=100 Newton 2: 8.454e-06 -> 9.174e-10, step=1"
+  ],
+  [
+   32.25449397200009,
+   "Re=100 converged in 3 steps; residual=9.174e-10"
+  ],
+  [
+   34.28050934199928,
+   "Re=150 Newton 0: 9.406e-03 -> 5.138e-04, step=1"
+  ],
+  [
+   36.229847197999334,
+   "Re=150 Newton 1: 5.138e-04 -> 1.278e-06, step=1"
+  ],
+  [
+   38.26002880999931,
+   "Re=150 Newton 2: 1.278e-06 -> 5.038e-11, step=1"
+  ],
+  [
+   38.83284701199955,
+   "Re=150 converged in 3 steps; residual=5.038e-11"
+  ],
+  [
+   40.85311980699953,
+   "Re=200 Newton 0: 5.379e-03 -> 2.209e-04, step=1"
+  ],
+  [
+   42.897680320999825,
+   "Re=200 Newton 1: 2.209e-04 -> 5.827e-07, step=1"
+  ],
+  [
+   44.97569443999964,
+   "Re=200 Newton 2: 5.827e-07 -> 9.835e-12, step=1"
+  ],
+  [
+   45.55936906699935,
+   "Re=200 converged in 3 steps; residual=9.835e-12"
+  ],
+  [
+   47.67168013199989,
+   "Re=250 Newton 0: 3.592e-03 -> 1.180e-04, step=1"
+  ],
+  [
+   49.690778391000094,
+   "Re=250 Newton 1: 1.180e-04 -> 3.984e-07, step=1"
+  ],
+  [
+   51.63603872299973,
+   "Re=250 Newton 2: 3.984e-07 -> 3.181e-12, step=1"
+  ],
+  [
+   52.19716673599942,
+   "Re=250 converged in 3 steps; residual=3.181e-12"
+  ],
+  [
+   54.2092973559993,
+   "Re=400 Newton 0: 5.900e-03 -> 4.371e-04, step=1"
+  ],
+  [
+   56.14468093100004,
+   "Re=400 Newton 1: 4.371e-04 -> 1.371e-05, step=1"
+  ],
+  [
+   58.13166657599959,
+   "Re=400 Newton 2: 1.371e-05 -> 5.129e-09, step=1"
+  ],
+  [
+   60.061400249000144,
+   "Re=400 Newton 3: 5.129e-09 -> 3.913e-15, step=1"
+  ],
+  [
+   60.60779359799926,
+   "Re=400 converged in 4 steps; residual=3.913e-15"
+  ]
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "folder": "runs/placement_extension/downstream_400x64_re126.1660809",
+ "layout": "downstream",
+ "Re": 126.16608088545433,
+ "blocks": [
+  [
+   9,
+   13
+  ],
+  [
+   16,
+   20
+  ]
+ ],
+ "theta_mean": 0.006896376959209468,
+ "theta_peak": 0.01425959348739026,
+ "dp": 1.4926232274838167,
+ "flow_residual_at_base": 5.874188137375161e-14,
+ "sensitivity": {
+  "block0": {
+   "dmean_ds_fixedRe": -0.00011025951649097641,
+   "dpeak_ds_fixedRe": -0.0012876073780234917,
+   "ddp_ds": -0.005966087135433894,
+   "dmean_ds_fixedPower": -0.00011442569789165917,
+   "dpeak_ds_fixedPower": -0.0013021265841237561,
+   "dRe_ds_fixedPower": 0.2012974913469378
+  },
+  "block1": {
+   "dmean_ds_fixedRe": -4.173194493965748e-05,
+   "dpeak_ds_fixedRe": 0.001165287935041362,
+   "ddp_ds": 0.057262945585279106,
+   "dmean_ds_fixedPower": -1.744627719834793e-06,
+   "dpeak_ds_fixedPower": 0.0013046443490506306,
+   "dRe_ds_fixedPower": -1.9320682101661224
+  },
+  "both_blocks": {
+   "dmean_ds_fixedRe": -0.00015199146143063388,
+   "dpeak_ds_fixedRe": -0.00012231944298212978,
+   "ddp_ds": 0.05129685844984521,
+   "dmean_ds_fixedPower": -0.00011617032561149395,
+   "dpeak_ds_fixedPower": 2.5177649268743403e-06,
+   "dRe_ds_fixedPower": -1.7307707188191843
+  }
+ },
+ "dRe": {
+  "dmean": -2.0696638456871308e-05,
+  "dpeak": -7.212810255663102e-05,
+  "ddp": -0.0058537069635988806,
+  "dPdRe": 119044.4254366043
+ },
+ "tangent_seconds": 50.077323305999926,
+ "linear_solver_stats": {
+  "plans": 2,
+  "reuses": 4,
+  "solves": 6
+ },
+ "bruteforce_both_blocks": {
+  "h": 0.02,
+  "dmean": -0.0002560177914893297,
+  "dpeak": -0.0004083649680245143,
+  "ddp": 1.3447347474704718,
+  "rel_err_mean": -0.40632461304171286,
+  "rel_err_dp": -0.9618535487787925
+ },
+ "bruteforce_Re": {
+  "dmean": -2.0696647142348135e-05,
+  "rel_err": -4.196562258806935e-07
+ },
+ "bruteforce_seconds": 59.82138933099941
+}

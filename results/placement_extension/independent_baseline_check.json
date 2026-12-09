@@ -1,0 +1,25 @@
+{
+  "scope": "Independent thermal-method check, straight fixed-total-heat baseline only; not paper validation",
+  "method": "Cell-centered conservative finite volume, prescribed analytical Poiseuille velocity, upwind convection, centered diffusion, Neumann heater",
+  "finite_volume_mesh_study": [
+    {
+      "nx": 500,
+      "ny": 100,
+      "Re": 200,
+      "peak_wall_theta_Q": 0.006852038116113483,
+      "energy_imbalance_relative": 2.118812937601522e-14,
+      "minimum_cell_theta": 2.845402199194267e-69
+    },
+    {
+      "nx": 1000,
+      "ny": 200,
+      "Re": 200,
+      "peak_wall_theta_Q": 0.006855753334129186,
+      "energy_imbalance_relative": 6.236222475919369e-14,
+      "minimum_cell_theta": 1.5065088546501792e-98
+    }
+  ],
+  "FEM_peak_wall_theta_Q": 0.006859729616146753,
+  "finest_FV_FEM_peak_difference_percent": 0.05796557940428437,
+  "check": "PASS"
+}

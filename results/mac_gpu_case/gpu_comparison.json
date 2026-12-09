@@ -1,0 +1,51 @@
+{
+  "status": "PASS: same-mesh CPU/Metal thermal equivalence",
+  "device": "Apple M5",
+  "macOS": "27.0.1",
+  "case": "I",
+  "Re": 5,
+  "Pr": 6.93,
+  "alpha": 0.4,
+  "nx": 100,
+  "ny": 16,
+  "inlet": "Adopted developed parabolic profile",
+  "heated_wall": "Paper-style isothermal",
+  "scope": "Hybrid CFD run: thermal factorization and correction solves on GPU; flow, assembly and float64 residuals on CPU. Not full-GPU CFD.",
+  "GPU_algorithm": "MPS dense float32 LU, CPU float64 residuals/accumulation, GPU iterative correction solves",
+  "CPU_algorithm": "SciPy float64 sparse direct LU",
+  "Nu_CPU": 1.2813001700660374,
+  "Nu_Metal": 1.2813001700828717,
+  "Nu_difference_percent": 1.3138379273414102e-09,
+  "temperature_coefficients_relative_L2": 9.465237239685936e-12,
+  "temperature_coefficients_max_abs_difference": 5.077360754057736e-11,
+  "reduced_solution_relative_L2": 9.890377880566772e-12,
+  "original_system_relative_residual": 7.372550484146834e-13,
+  "mass_imbalance_relative": 3.552713678800501e-15,
+  "energy_imbalance_relative": 2.7204530675978086e-11,
+  "raw_temperature_bounds": [
+    -0.003829323669509499,
+    1.001111713711282
+  ],
+  "CPU_sparse_solve_seconds": [
+    0.015977416999999994,
+    0.015653999999999835,
+    0.015912125000000055
+  ],
+  "GPU_mixed_solve_seconds": [
+    1.2034577083322802,
+    1.2013900833335356,
+    1.2009438749992114
+  ],
+  "CPU_sparse_solve_median_seconds": 0.015912125000000055,
+  "GPU_mixed_solve_median_seconds": 1.2013900833335356,
+  "CPU_time_over_GPU_time": 0.01324476139826972,
+  "measured_acceleration": false,
+  "timing_limit": "Different factorization algorithms, storage and arithmetic. GPU time includes refinement and synchronization, excludes dense conversion/process startup. Neither is an end-to-end CFD speedup.",
+  "warmup_runs_each": 1,
+  "timed_repeats_each": 3,
+  "temperature_unknowns_free": 6294,
+  "matrix_storage": "Dense GPU prototype; limited to 7000 thermal unknowns, not production finest-grid support.",
+  "CPU_source_folder": "runs/mac_gpu_I_re5_100x16_P2_cpu",
+  "GPU_source_folder": "runs/mac_gpu_I_re5_100x16_P2_metal",
+  "excluded_diagnostic": "Initial 50x12 Re250 CPU and GPU fields matched, but large scalar oscillations invalidate that coarse CFD field; excluded from accepted plots and results."
+}

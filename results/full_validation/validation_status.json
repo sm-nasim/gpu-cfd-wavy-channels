@@ -1,0 +1,69 @@
+{
+  "overall_status": "CONDITIONAL FULL-AMPLITUDE REPRODUCTION (parabolic developed inlet); see limits",
+  "meshes": [
+    "400x64",
+    "600x96"
+  ],
+  "compared_on": "600x96",
+  "gpu": "all flow (Stokes+Newton) and thermal linear systems solved with CUDA cuDSS FP64 on NVIDIA A100",
+  "cases": 72,
+  "excluded_ill_posed_outflow": [
+    [
+      "I",
+      0.6,
+      400
+    ],
+    [
+      "II",
+      0.6,
+      400
+    ],
+    [
+      "III",
+      0.6,
+      400
+    ]
+  ],
+  "ER_vs_Table3_exact_percent": {
+    "n": 69,
+    "mean_abs": 1.3832154941804553,
+    "max_abs": 2.961706168071565
+  },
+  "enhancement_diff_percentage_points": {
+    "n": 69,
+    "mean_abs": 1.6113568773211255,
+    "max_abs": 3.641398936480641
+  },
+  "PF_vs_Fig8_digitized_percent": {
+    "n": 69,
+    "mean_abs": 1.4269793751178932,
+    "max_abs": 3.8356261322407437
+  },
+  "N_vs_Fig9_digitized_percent": {
+    "n": 66,
+    "mean_abs": 5.6368632572772,
+    "max_abs": 16.347926241781806
+  },
+  "N_straight_vs_Fig9_percent": [
+    -5.269155771178092,
+    2.426051430261933,
+    0.36778076179724284,
+    0.3160862239177664,
+    0.0912002909583487,
+    0.03680305318705113
+  ],
+  "mesh_change_percent_max": {
+    "Nu": 11.116927624569705,
+    "PF": 10.885738749877882,
+    "N_thermal": 314.43482520561014
+  },
+  "max_mass_imbalance": 1.6653345369377348e-14,
+  "max_energy_imbalance": 3.399993736222182e-10,
+  "max_momentum_residual": 7.356489537576248e-10,
+  "entropy_definition": "N=(1/A) int |grad theta|^2 dA (thermal); viscous term reported separately; no fitted parameters",
+  "not_validated": [
+    "printed uniform inlet (Eq. 7)",
+    "Bejan-number magnitudes (unstated Brinkman/temperature ratio)",
+    "Table 2 and Fig. 3 external benchmarks (different geometries)"
+  ]
+}

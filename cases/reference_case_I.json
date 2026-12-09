@@ -1,0 +1,23 @@
+{
+  "status": "PDF inspected; numerical reproduction pending; printed ambiguities documented",
+  "source_doi": "10.1016/j.jer.2024.05.021",
+  "coordinates": "dimensionless x=x_dimensional/L, y=y_dimensional/L; L is channel half-height",
+  "domain": {"x": [0, 25], "nominal_y": [-1, 1]},
+  "heated_x": [1, 20],
+  "wave_intervals": [[1, 5], [16, 20]],
+  "Re_half_height": 250,
+  "Pr": 6.93,
+  "amplitude_over_half_height": 0.4,
+  "gamma_over_half_height": 1,
+  "wave_equation_as_printed": "y= +/-1 +/- alpha*sin(pi*(x-x1)/lambda)",
+  "geometry_questions": [
+    "Figure 1: reflected upper/lower walls; first upper deflection outward. Use h=1+alpha*sin(pi*(x-a)/lambda), upper=h, lower=-h on each block starting at a.",
+    "Equation 1 gives a full period 2*gamma. Figure shows two cycles per 4L block, consistent with gamma/L=1; figure wavelength arrow differs."
+  ],
+  "inlet": {"u": 1, "v": 0, "theta": 0},
+  "walls": {"velocity": "no slip", "heated": "theta=1", "unheated": "zero normal thermal flux"},
+  "outlet_question": "Printed dv/dy=0 needs assessment against a conventional zero-streamwise-gradient outflow and a pressure datum.",
+  "metric": "Equation 10: Nu_local=-dtheta/dn, dimensionless gradient; choose normal into fluid for positive heat input. Equation 11: integrate local Nu with ds, divide by l=x2-x1=19. For two symmetric heated walls use their mean (sum/38).",
+  "metric_question": "Equation 11 calls l a wall length but sets l=x2-x1, a projected length. Retain arc-length and projected-length diagnostics. It is not the usual bulk-temperature-based Nu_Dh.",
+  "scope": "2D constant-property incompressible laminar Newtonian flow; no solid conduction, gravity, radiation or viscous heating"
+}

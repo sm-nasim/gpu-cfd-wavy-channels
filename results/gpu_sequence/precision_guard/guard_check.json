@@ -1,0 +1,33 @@
+{
+  "policy": "always",
+  "seconds": 0.022384457999999996,
+  "rebuilds": 1,
+  "pass": true,
+  "cases": [
+    {
+      "Re": "manufactured cancellation test",
+      "n": 2,
+      "nnz": 4,
+      "seconds": 0.022319250000000013,
+      "configure_seconds": 0.006848708000000009,
+      "factor_seconds": 0.00023004199999998587,
+      "rebuild": true,
+      "reason": "first or changed sparsity",
+      "probe_defect": null,
+      "age_before_increment": 0,
+      "correction_solves": 6,
+      "krylov_callbacks": 11,
+      "callback_scope": "SciPy inner-iteration callbacks",
+      "original_relative_residual": 1.1147377768727115e-14,
+      "relative_solution_error_vs_direct_CPU": 3.142908155950863e-10,
+      "pass": true,
+      "matrix_CSR_bytes": 44,
+      "Metal_GPU_matvec_calls": 19,
+      "Metal_GPU_command_seconds": 0.00014200000077835284,
+      "Metal_value_precision_final": "float32",
+      "Metal_precision_upgrades": 1,
+      "Metal_CSR_bytes": 44,
+      "source_folder": "manufactured 2x2 matrix; not CFD"
+    }
+  ]
+}

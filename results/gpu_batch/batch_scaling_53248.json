@@ -1,0 +1,26 @@
+[
+ {
+  "K": 1,
+  "batched_seconds": 3.3575298420000763,
+  "sequential_seconds": 3.3280986469999334,
+  "per_design_batched": 3.3575298420000763,
+  "per_design_sequential": 3.3280986469999334,
+  "speedup": 0.9912342715075882,
+  "max_Nu_rel_diff": 1.5543122344752192e-15,
+  "gpu_mem_GB": 1.197618688
+ },
+ {
+  "K": 2,
+  "batched_seconds": 10.15407397799936,
+  "sequential_seconds": 6.714638157000081,
+  "per_design_batched": 5.07703698899968,
+  "per_design_sequential": 3.3573190785000406,
+  "speedup": 0.6612752843389325,
+  "max_Nu_rel_diff": 5.995204332975845e-15,
+  "gpu_mem_GB": 2.151348736
+ },
+ {
+  "K": 4,
+  "error": "ALLOC_FAILED (2)"
+ }
+]

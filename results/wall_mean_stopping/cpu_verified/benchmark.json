@@ -1,0 +1,5001 @@
+{
+  "backend": "cpu",
+  "device": "CPU",
+  "repeats": 3,
+  "thresholds": {
+    "goal_rtol": 1e-05,
+    "residual_rtol": 1e-09,
+    "residual_cap": 1e-05,
+    "dual_defect_limit": 0.05,
+    "estimate_margin": 2.0,
+    "max_corrections": 12
+  },
+  "runs": [
+    {
+      "order": "forward",
+      "repeat": 0,
+      "policy": "residual",
+      "seconds": 1.5134229590039467,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 9,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.74394345578155e-09,
+              "wall_mean": 0.008040561018668829,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.977573361264075e-11,
+              "wall_mean": 0.00804056101911679,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.038819743667233e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.061890327812513815,
+              "wall_mean": 0.00804056101911679,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004208721050702297,
+              "wall_mean": 0.007918550789993954,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1220336213352397e-06,
+              "wall_mean": 0.007918507534854506,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.876692848750738e-09,
+              "wall_mean": 0.007918506950590772,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.2352676173479691e-11,
+              "wall_mean": 0.007918506950488024,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.507598830623736e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.0603410032385968,
+              "wall_mean": 0.007918506950488024,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00036139729887995216,
+              "wall_mean": 0.0078035903135093305,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0072035727604805e-06,
+              "wall_mean": 0.007803540044329719,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.5023514111391637e-09,
+              "wall_mean": 0.007803539330887603,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1442084489203481e-11,
+              "wall_mean": 0.007803539330855458,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 8.993129302650878e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.6146851176799137,
+              "wall_mean": 0.007803539330855458,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0028480296914902975,
+              "wall_mean": 0.006935794752713705,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.420086219723525e-06,
+              "wall_mean": 0.00693530871210927,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1562281905452e-08,
+              "wall_mean": 0.006935302786631561,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.350852596111085e-11,
+              "wall_mean": 0.006935302783513124,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 6.724104959644959e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.04585961032218627,
+              "wall_mean": 0.006935302783513124,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021523610527592925,
+              "wall_mean": 0.00687030170918675,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.201936902659384e-07,
+              "wall_mean": 0.006870259192860106,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0951743339971194e-09,
+              "wall_mean": 0.006870258949067403,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.683469076087143e-12,
+              "wall_mean": 0.00687025894898682,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 1.8331321321521978e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.8415750969013588,
+              "wall_mean": 0.00687025894898682,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0020023096379929066,
+              "wall_mean": 0.0060509122718374825,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4595883560425007e-06,
+              "wall_mean": 0.0060506261782313775,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.06764370195868e-09,
+              "wall_mean": 0.006050624750265864,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.2719291634302888e-11,
+              "wall_mean": 0.006050624749315435,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 7.996106145981981e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.7676443857031716,
+              "wall_mean": 0.006050624749315435,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747467055453756,
+              "wall_mean": 0.007591146745581258,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.529750638509047e-05,
+              "wall_mean": 0.007592393942988569,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.4356139208923606e-08,
+              "wall_mean": 0.00759240303263229,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.7540722886112404e-10,
+              "wall_mean": 0.007592403041062224,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 9.878625225894093e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 0,
+      "policy": "fresh",
+      "seconds": 2.5295737630003714,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16843855600018287,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.008040561019125293,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": -1.2944485954588158e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -9.471679667742587e-11
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.1779901118938029e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16555436400085455,
+          "history": [
+            {
+              "relative_residual": 0.06189030755334208,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -0.00012205416335987277,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00042086592775499086,
+              "wall_mean": 0.007918551024267879,
+              "estimated_signed_error": -4.407378561014135e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1219598039047654e-06,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -5.834995889604872e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.368810668436166e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16573610499472125,
+          "history": [
+            {
+              "relative_residual": 0.06034104149498386,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -0.00011496820313325992,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003613991867002464,
+              "wall_mean": 0.007803590043244012,
+              "estimated_signed_error": -5.0712395382479e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0061841115096763e-06,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -7.140405389394607e-10
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 9.150216263562187e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16683026200189488,
+          "history": [
+            {
+              "relative_residual": 0.6146853217328541,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -0.0008682372614225624,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002847774270352006,
+              "wall_mean": 0.0069357936784985716,
+              "estimated_signed_error": -4.908950319655177e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.41492918255125e-06,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -5.926691930064541e-09
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 8.54568605911512e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16671538700029487,
+          "history": [
+            {
+              "relative_residual": 0.0458611054856327,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -6.504976117284191e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021525506181306272,
+              "wall_mean": 0.006870301702783568,
+              "estimated_signed_error": -4.27537978903051e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.20705912326684e-07,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -2.438000094415018e-10
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 3.5486312158935414e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16615576500043971,
+          "history": [
+            {
+              "relative_residual": 0.8415752665129183,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -0.0008196344434750013,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002002378072239535,
+              "wall_mean": 0.006050911517130218,
+              "estimated_signed_error": -2.8676781950717595e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4617110269269495e-06,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": -1.4271961972386927e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 2.3587585536461663e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 3,
+          "arnoldi_steps": 6,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16677209299814422,
+          "history": [
+            {
+              "relative_residual": 0.7676445927034958,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": 0.001541776864630499,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747433442166077,
+              "wall_mean": 0.007591146510225546,
+              "estimated_signed_error": 1.2565309118518117e-06,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.5285589928919737e-05,
+              "wall_mean": 0.007592393952517949,
+              "estimated_signed_error": 9.088619466198696e-09,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.426141981735376e-08,
+              "wall_mean": 0.007592403032630797,
+              "estimated_signed_error": 8.506623541066449e-12
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.1203870354814152e-09,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 0,
+      "policy": "guarded",
+      "seconds": 2.5303393229987705,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1680788309968193,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.008040561019125293,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": -1.2944485954588158e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -9.471679667742587e-11
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.1779901118938029e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": 1.4229722947147267,
+          "dual_seconds": 0.16666320899821585,
+          "history": [
+            {
+              "relative_residual": 0.06189030755334208,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -0.00012205416335987277,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00042086592775499086,
+              "wall_mean": 0.007918551024267879,
+              "estimated_signed_error": -4.407378561014135e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1219598039047654e-06,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -5.834995889604872e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.368810668436166e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": 1.3373267960713393,
+          "dual_seconds": 0.16607040399685502,
+          "history": [
+            {
+              "relative_residual": 0.06034104149498386,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -0.00011496820313325992,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003613991867002464,
+              "wall_mean": 0.007803590043244012,
+              "estimated_signed_error": -5.0712395382479e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0061841115096763e-06,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -7.140405389394607e-10
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 9.150216263562187e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": 9.732425328917294,
+          "dual_seconds": 0.16671342300105607,
+          "history": [
+            {
+              "relative_residual": 0.6146853217328541,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -0.0008682372614225624,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002847774270352006,
+              "wall_mean": 0.0069357936784985716,
+              "estimated_signed_error": -4.908950319655177e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.41492918255125e-06,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -5.926691930064541e-09
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 8.54568605911512e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": 0.8313153483449804,
+          "dual_seconds": 0.1668172690042411,
+          "history": [
+            {
+              "relative_residual": 0.0458611054856327,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -6.504976117284191e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021525506181306272,
+              "wall_mean": 0.006870301702783568,
+              "estimated_signed_error": -4.27537978903051e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.20705912326684e-07,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -2.438000094415018e-10
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 3.5486312158935414e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": 11.874770935340417,
+          "dual_seconds": 0.16744422700139694,
+          "history": [
+            {
+              "relative_residual": 0.8415752665129183,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -0.0008196344434750013,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002002378072239535,
+              "wall_mean": 0.006050911517130218,
+              "estimated_signed_error": -2.8676781950717595e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4617110269269495e-06,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": -1.4271961972386927e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 2.3587585536461663e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 3,
+          "arnoldi_steps": 6,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": 18.402762095878597,
+          "dual_seconds": 0.16689969199796906,
+          "history": [
+            {
+              "relative_residual": 0.7676445927034958,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": 0.001541776864630499,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747433442166077,
+              "wall_mean": 0.007591146510225546,
+              "estimated_signed_error": 1.2565309118518117e-06,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.5285589928919737e-05,
+              "wall_mean": 0.007592393952517949,
+              "estimated_signed_error": 9.088619466198696e-09,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.426141981735376e-08,
+              "wall_mean": 0.007592403032630797,
+              "estimated_signed_error": 8.506623541066449e-12
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.1203870354814152e-09,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 1,
+      "policy": "fresh",
+      "seconds": 2.531625902003725,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1681399360022624,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.008040561019125293,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": -1.2944485954588158e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -9.471679667742587e-11
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.1779901118938029e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16602224399684928,
+          "history": [
+            {
+              "relative_residual": 0.06189030755334208,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -0.00012205416335987277,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00042086592775499086,
+              "wall_mean": 0.007918551024267879,
+              "estimated_signed_error": -4.407378561014135e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1219598039047654e-06,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -5.834995889604872e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.368810668436166e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16632620499876793,
+          "history": [
+            {
+              "relative_residual": 0.06034104149498386,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -0.00011496820313325992,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003613991867002464,
+              "wall_mean": 0.007803590043244012,
+              "estimated_signed_error": -5.0712395382479e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0061841115096763e-06,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -7.140405389394607e-10
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 9.150216263562187e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1666416890002438,
+          "history": [
+            {
+              "relative_residual": 0.6146853217328541,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -0.0008682372614225624,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002847774270352006,
+              "wall_mean": 0.0069357936784985716,
+              "estimated_signed_error": -4.908950319655177e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.41492918255125e-06,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -5.926691930064541e-09
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 8.54568605911512e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16737284299597377,
+          "history": [
+            {
+              "relative_residual": 0.0458611054856327,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -6.504976117284191e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021525506181306272,
+              "wall_mean": 0.006870301702783568,
+              "estimated_signed_error": -4.27537978903051e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.20705912326684e-07,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -2.438000094415018e-10
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 3.5486312158935414e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16669844500574982,
+          "history": [
+            {
+              "relative_residual": 0.8415752665129183,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -0.0008196344434750013,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002002378072239535,
+              "wall_mean": 0.006050911517130218,
+              "estimated_signed_error": -2.8676781950717595e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4617110269269495e-06,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": -1.4271961972386927e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 2.3587585536461663e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 3,
+          "arnoldi_steps": 6,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1670308499960811,
+          "history": [
+            {
+              "relative_residual": 0.7676445927034958,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": 0.001541776864630499,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747433442166077,
+              "wall_mean": 0.007591146510225546,
+              "estimated_signed_error": 1.2565309118518117e-06,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.5285589928919737e-05,
+              "wall_mean": 0.007592393952517949,
+              "estimated_signed_error": 9.088619466198696e-09,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.426141981735376e-08,
+              "wall_mean": 0.007592403032630797,
+              "estimated_signed_error": 8.506623541066449e-12
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.1203870354814152e-09,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 1,
+      "policy": "guarded",
+      "seconds": 2.534852580000006,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16730755099706585,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.008040561019125293,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": -1.2944485954588158e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -9.471679667742587e-11
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.1779901118938029e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": 1.4229722947147267,
+          "dual_seconds": 0.16556857999967178,
+          "history": [
+            {
+              "relative_residual": 0.06189030755334208,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -0.00012205416335987277,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00042086592775499086,
+              "wall_mean": 0.007918551024267879,
+              "estimated_signed_error": -4.407378561014135e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1219598039047654e-06,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -5.834995889604872e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.368810668436166e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": 1.3373267960713393,
+          "dual_seconds": 0.1659440560033545,
+          "history": [
+            {
+              "relative_residual": 0.06034104149498386,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -0.00011496820313325992,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003613991867002464,
+              "wall_mean": 0.007803590043244012,
+              "estimated_signed_error": -5.0712395382479e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0061841115096763e-06,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -7.140405389394607e-10
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 9.150216263562187e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": 9.732425328917294,
+          "dual_seconds": 0.16871371399611235,
+          "history": [
+            {
+              "relative_residual": 0.6146853217328541,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -0.0008682372614225624,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002847774270352006,
+              "wall_mean": 0.0069357936784985716,
+              "estimated_signed_error": -4.908950319655177e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.41492918255125e-06,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -5.926691930064541e-09
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 8.54568605911512e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": 0.8313153483449804,
+          "dual_seconds": 0.16772190000483533,
+          "history": [
+            {
+              "relative_residual": 0.0458611054856327,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -6.504976117284191e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021525506181306272,
+              "wall_mean": 0.006870301702783568,
+              "estimated_signed_error": -4.27537978903051e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.20705912326684e-07,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -2.438000094415018e-10
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 3.5486312158935414e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": 11.874770935340417,
+          "dual_seconds": 0.16658245800499571,
+          "history": [
+            {
+              "relative_residual": 0.8415752665129183,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -0.0008196344434750013,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002002378072239535,
+              "wall_mean": 0.006050911517130218,
+              "estimated_signed_error": -2.8676781950717595e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4617110269269495e-06,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": -1.4271961972386927e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 2.3587585536461663e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 3,
+          "arnoldi_steps": 6,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": 18.402762095878597,
+          "dual_seconds": 0.1661791290025576,
+          "history": [
+            {
+              "relative_residual": 0.7676445927034958,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": 0.001541776864630499,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747433442166077,
+              "wall_mean": 0.007591146510225546,
+              "estimated_signed_error": 1.2565309118518117e-06,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.5285589928919737e-05,
+              "wall_mean": 0.007592393952517949,
+              "estimated_signed_error": 9.088619466198696e-09,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.426141981735376e-08,
+              "wall_mean": 0.007592403032630797,
+              "estimated_signed_error": 8.506623541066449e-12
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.1203870354814152e-09,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 1,
+      "policy": "residual",
+      "seconds": 1.5158903999981703,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 9,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.74394345578155e-09,
+              "wall_mean": 0.008040561018668829,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.977573361264075e-11,
+              "wall_mean": 0.00804056101911679,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.038819743667233e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.061890327812513815,
+              "wall_mean": 0.00804056101911679,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004208721050702297,
+              "wall_mean": 0.007918550789993954,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1220336213352397e-06,
+              "wall_mean": 0.007918507534854506,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.876692848750738e-09,
+              "wall_mean": 0.007918506950590772,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.2352676173479691e-11,
+              "wall_mean": 0.007918506950488024,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.507598830623736e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.0603410032385968,
+              "wall_mean": 0.007918506950488024,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00036139729887995216,
+              "wall_mean": 0.0078035903135093305,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0072035727604805e-06,
+              "wall_mean": 0.007803540044329719,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.5023514111391637e-09,
+              "wall_mean": 0.007803539330887603,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1442084489203481e-11,
+              "wall_mean": 0.007803539330855458,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 8.993129302650878e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.6146851176799137,
+              "wall_mean": 0.007803539330855458,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0028480296914902975,
+              "wall_mean": 0.006935794752713705,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.420086219723525e-06,
+              "wall_mean": 0.00693530871210927,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1562281905452e-08,
+              "wall_mean": 0.006935302786631561,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.350852596111085e-11,
+              "wall_mean": 0.006935302783513124,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 6.724104959644959e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.04585961032218627,
+              "wall_mean": 0.006935302783513124,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021523610527592925,
+              "wall_mean": 0.00687030170918675,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.201936902659384e-07,
+              "wall_mean": 0.006870259192860106,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0951743339971194e-09,
+              "wall_mean": 0.006870258949067403,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.683469076087143e-12,
+              "wall_mean": 0.00687025894898682,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 1.8331321321521978e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.8415750969013588,
+              "wall_mean": 0.00687025894898682,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0020023096379929066,
+              "wall_mean": 0.0060509122718374825,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4595883560425007e-06,
+              "wall_mean": 0.0060506261782313775,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.06764370195868e-09,
+              "wall_mean": 0.006050624750265864,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.2719291634302888e-11,
+              "wall_mean": 0.006050624749315435,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 7.996106145981981e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.7676443857031716,
+              "wall_mean": 0.006050624749315435,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747467055453756,
+              "wall_mean": 0.007591146745581258,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.529750638509047e-05,
+              "wall_mean": 0.007592393942988569,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.4356139208923606e-08,
+              "wall_mean": 0.00759240303263229,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.7540722886112404e-10,
+              "wall_mean": 0.007592403041062224,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 9.878625225894093e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 2,
+      "policy": "guarded",
+      "seconds": 2.5302570670028217,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16690841899981024,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.008040561019125293,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": -1.2944485954588158e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -9.471679667742587e-11
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.1779901118938029e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": 1.4229722947147267,
+          "dual_seconds": 0.16607950199977495,
+          "history": [
+            {
+              "relative_residual": 0.06189030755334208,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -0.00012205416335987277,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00042086592775499086,
+              "wall_mean": 0.007918551024267879,
+              "estimated_signed_error": -4.407378561014135e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1219598039047654e-06,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -5.834995889604872e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.368810668436166e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": 1.3373267960713393,
+          "dual_seconds": 0.16578755200316664,
+          "history": [
+            {
+              "relative_residual": 0.06034104149498386,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -0.00011496820313325992,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003613991867002464,
+              "wall_mean": 0.007803590043244012,
+              "estimated_signed_error": -5.0712395382479e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0061841115096763e-06,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -7.140405389394607e-10
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 9.150216263562187e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": 9.732425328917294,
+          "dual_seconds": 0.16659025099943392,
+          "history": [
+            {
+              "relative_residual": 0.6146853217328541,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -0.0008682372614225624,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002847774270352006,
+              "wall_mean": 0.0069357936784985716,
+              "estimated_signed_error": -4.908950319655177e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.41492918255125e-06,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -5.926691930064541e-09
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 8.54568605911512e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": 0.8313153483449804,
+          "dual_seconds": 0.16675824800040573,
+          "history": [
+            {
+              "relative_residual": 0.0458611054856327,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -6.504976117284191e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021525506181306272,
+              "wall_mean": 0.006870301702783568,
+              "estimated_signed_error": -4.27537978903051e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.20705912326684e-07,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -2.438000094415018e-10
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 3.5486312158935414e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": 11.874770935340417,
+          "dual_seconds": 0.16571222100174055,
+          "history": [
+            {
+              "relative_residual": 0.8415752665129183,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -0.0008196344434750013,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002002378072239535,
+              "wall_mean": 0.006050911517130218,
+              "estimated_signed_error": -2.8676781950717595e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4617110269269495e-06,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": -1.4271961972386927e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 2.3587585536461663e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 3,
+          "arnoldi_steps": 6,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": 18.402762095878597,
+          "dual_seconds": 0.16646345200570067,
+          "history": [
+            {
+              "relative_residual": 0.7676445927034958,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": 0.001541776864630499,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747433442166077,
+              "wall_mean": 0.007591146510225546,
+              "estimated_signed_error": 1.2565309118518117e-06,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.5285589928919737e-05,
+              "wall_mean": 0.007592393952517949,
+              "estimated_signed_error": 9.088619466198696e-09,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.426141981735376e-08,
+              "wall_mean": 0.007592403032630797,
+              "estimated_signed_error": 8.506623541066449e-12
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.1203870354814152e-09,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 2,
+      "policy": "residual",
+      "seconds": 1.5181521020058426,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 9,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.74394345578155e-09,
+              "wall_mean": 0.008040561018668829,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.977573361264075e-11,
+              "wall_mean": 0.00804056101911679,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.038819743667233e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.061890327812513815,
+              "wall_mean": 0.00804056101911679,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004208721050702297,
+              "wall_mean": 0.007918550789993954,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1220336213352397e-06,
+              "wall_mean": 0.007918507534854506,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.876692848750738e-09,
+              "wall_mean": 0.007918506950590772,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.2352676173479691e-11,
+              "wall_mean": 0.007918506950488024,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.507598830623736e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.0603410032385968,
+              "wall_mean": 0.007918506950488024,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00036139729887995216,
+              "wall_mean": 0.0078035903135093305,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0072035727604805e-06,
+              "wall_mean": 0.007803540044329719,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.5023514111391637e-09,
+              "wall_mean": 0.007803539330887603,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1442084489203481e-11,
+              "wall_mean": 0.007803539330855458,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 8.993129302650878e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.6146851176799137,
+              "wall_mean": 0.007803539330855458,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0028480296914902975,
+              "wall_mean": 0.006935794752713705,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.420086219723525e-06,
+              "wall_mean": 0.00693530871210927,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1562281905452e-08,
+              "wall_mean": 0.006935302786631561,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.350852596111085e-11,
+              "wall_mean": 0.006935302783513124,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 6.724104959644959e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.04585961032218627,
+              "wall_mean": 0.006935302783513124,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021523610527592925,
+              "wall_mean": 0.00687030170918675,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.201936902659384e-07,
+              "wall_mean": 0.006870259192860106,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0951743339971194e-09,
+              "wall_mean": 0.006870258949067403,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.683469076087143e-12,
+              "wall_mean": 0.00687025894898682,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 1.8331321321521978e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.8415750969013588,
+              "wall_mean": 0.00687025894898682,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0020023096379929066,
+              "wall_mean": 0.0060509122718374825,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4595883560425007e-06,
+              "wall_mean": 0.0060506261782313775,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.06764370195868e-09,
+              "wall_mean": 0.006050624750265864,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.2719291634302888e-11,
+              "wall_mean": 0.006050624749315435,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 7.996106145981981e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.7676443857031716,
+              "wall_mean": 0.006050624749315435,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747467055453756,
+              "wall_mean": 0.007591146745581258,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.529750638509047e-05,
+              "wall_mean": 0.007592393942988569,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.4356139208923606e-08,
+              "wall_mean": 0.00759240303263229,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.7540722886112404e-10,
+              "wall_mean": 0.007592403041062224,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 9.878625225894093e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "forward",
+      "repeat": 2,
+      "policy": "fresh",
+      "seconds": 2.526289185996575,
+      "cases": [
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16673771899513667,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.008040561019125293,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0007260210821360108,
+              "wall_mean": 0.008040573963611294,
+              "estimated_signed_error": -1.2944485954588158e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4692617341637113e-06,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -9.471679667742587e-11
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 1.1779901118938029e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16554318300040904,
+          "history": [
+            {
+              "relative_residual": 0.06189030755334208,
+              "wall_mean": 0.008040561113842156,
+              "estimated_signed_error": -0.00012205416335987277,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00042086592775499086,
+              "wall_mean": 0.007918551024267879,
+              "estimated_signed_error": -4.407378561014135e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1219598039047654e-06,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -5.834995889604872e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 7.368810668436166e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16534342700470006,
+          "history": [
+            {
+              "relative_residual": 0.06034104149498386,
+              "wall_mean": 0.007918507533981864,
+              "estimated_signed_error": -0.00011496820313325992,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003613991867002464,
+              "wall_mean": 0.007803590043244012,
+              "estimated_signed_error": -5.0712395382479e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0061841115096763e-06,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -7.140405389394607e-10
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 9.150216263562187e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16521487499994691,
+          "history": [
+            {
+              "relative_residual": 0.6146853217328541,
+              "wall_mean": 0.007803540044889165,
+              "estimated_signed_error": -0.0008682372614225624,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002847774270352006,
+              "wall_mean": 0.0069357936784985716,
+              "estimated_signed_error": -4.908950319655177e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.41492918255125e-06,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -5.926691930064541e-09
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 8.54568605911512e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16597182899567997,
+          "history": [
+            {
+              "relative_residual": 0.0458611054856327,
+              "wall_mean": 0.006935308710158522,
+              "estimated_signed_error": -6.504976117284191e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00021525506181306272,
+              "wall_mean": 0.006870301702783568,
+              "estimated_signed_error": -4.27537978903051e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.20705912326684e-07,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -2.438000094415018e-10
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 3.5486312158935414e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16565834799985169,
+          "history": [
+            {
+              "relative_residual": 0.8415752665129183,
+              "wall_mean": 0.0068702591927857146,
+              "estimated_signed_error": -0.0008196344434750013,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002002378072239535,
+              "wall_mean": 0.006050911517130218,
+              "estimated_signed_error": -2.8676781950717595e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.4617110269269495e-06,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": -1.4271961972386927e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 2.3587585536461663e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 3,
+          "arnoldi_steps": 6,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.165518827001506,
+          "history": [
+            {
+              "relative_residual": 0.7676445927034958,
+              "wall_mean": 0.006050626176506885,
+              "estimated_signed_error": 0.001541776864630499,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.004747433442166077,
+              "wall_mean": 0.007591146510225546,
+              "estimated_signed_error": 1.2565309118518117e-06,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.5285589928919737e-05,
+              "wall_mean": 0.007592393952517949,
+              "estimated_signed_error": 9.088619466198696e-09,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.426141981735376e-08,
+              "wall_mean": 0.007592403032630797,
+              "estimated_signed_error": 8.506623541066449e-12
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.1203870354814152e-09,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 0,
+      "policy": "residual",
+      "seconds": 1.4579112569990684,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 9,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.148410945340336e-09,
+              "wall_mean": 0.0075924030401992686,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.331321904639885e-11,
+              "wall_mean": 0.007592403041136921,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 4.0212740303389775e-14,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.6337331878506343,
+              "wall_mean": 0.007592403041136921,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0036095258094195875,
+              "wall_mean": 0.006050989140210579,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.299871152917134e-06,
+              "wall_mean": 0.006050627553689358,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 9.963357034892977e-09,
+              "wall_mean": 0.006050624750996962,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4649346543536093e-11,
+              "wall_mean": 0.006050624749320327,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 1.6081089771535652e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.5226642330252043,
+              "wall_mean": 0.006050624749320327,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0023439980794232665,
+              "wall_mean": 0.006869535948691148,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.027269648399961e-06,
+              "wall_mean": 0.006870255809276179,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3453286855333227e-08,
+              "wall_mean": 0.006870258947862672,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.349029120380046e-11,
+              "wall_mean": 0.006870258948970067,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 2.255181768363272e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.04434788093793286,
+              "wall_mean": 0.006870258948970067,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020564214504863537,
+              "wall_mean": 0.006935257496327658,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.537738635390745e-07,
+              "wall_mean": 0.006935302379582287,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.403835844659728e-09,
+              "wall_mean": 0.006935302783171488,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.61690829500375e-12,
+              "wall_mean": 0.006935302783463681,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 4.0508464548107544e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.4328495935901777,
+              "wall_mean": 0.006935302783463681,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804116792726583,
+              "wall_mean": 0.0078030440461923055,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.618049449119037e-06,
+              "wall_mean": 0.007803533736707017,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.8644676757756e-08,
+              "wall_mean": 0.007803539330368207,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 8.94426067922863e-11,
+              "wall_mean": 0.007803539330792095,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.220401342596758e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.05851559306278716,
+              "wall_mean": 0.007803539330792095,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933734420563805,
+              "wall_mean": 0.007918463937345136,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0341206267625226e-06,
+              "wall_mean": 0.007918506400100108,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.5748434890944863e-09,
+              "wall_mean": 0.007918506950370255,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1410507686441348e-11,
+              "wall_mean": 0.007918506950476856,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.596259141817353e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.06006844928890146,
+              "wall_mean": 0.007918506950476856,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588762608258897,
+              "wall_mean": 0.008040524805221171,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.321571770657976e-06,
+              "wall_mean": 0.008040560362173713,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.5268513853612195e-09,
+              "wall_mean": 0.00804056101875179,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.805289978119854e-11,
+              "wall_mean": 0.008040561019119435,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 7.098062215296359e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 0,
+      "policy": "fresh",
+      "seconds": 2.4526240850027534,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16605224900558824,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.00759240304113736,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": 9.120607165678588e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": 1.4661521211274214e-10
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.9310755372755346e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16624376000254415,
+          "history": [
+            {
+              "relative_residual": 1.633733277289308,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": -0.0015417781452114585,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.003609453234787924,
+              "wall_mean": 0.0060509918662060135,
+              "estimated_signed_error": -3.671168953274682e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.297707954879168e-06,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": -2.793243780842875e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 4.6164553151341266e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16525269599515013,
+          "history": [
+            {
+              "relative_residual": 0.5226644931938976,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": 0.0008196314064312108,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002344042261187179,
+              "wall_mean": 0.006869537291507569,
+              "estimated_signed_error": 7.216574781262232e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.034239095319843e-06,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 3.1402864259190864e-09
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 4.570841238452694e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1657629560068017,
+          "history": [
+            {
+              "relative_residual": 0.044348251154654066,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 6.504697476732762e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020566536451729154,
+              "wall_mean": 0.006935257622396102,
+              "estimated_signed_error": 4.516107048259355e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.5364582839432787e-07,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 4.0361241662674313e-10
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 5.819678087085531e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16456748800555943,
+          "history": [
+            {
+              "relative_residual": 0.43284963511422764,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 0.0008682369509944153,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804027869150693,
+              "wall_mean": 0.007803045637185204,
+              "estimated_signed_error": 4.936936633849911e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.610435080041349e-06,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 5.591924364422582e-09
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.165881991719828e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1646710919958423,
+          "history": [
+            {
+              "relative_residual": 0.05851630953610342,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 0.00011497321155803265,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933985355859249,
+              "wall_mean": 0.007918463970702713,
+              "estimated_signed_error": 4.2979779556722236e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0346928016060534e-06,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 5.49674750741388e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.941643892902966e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16579588699823944,
+          "history": [
+            {
+              "relative_residual": 0.06006847204543194,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 0.00012205461831781318,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588765494685394,
+              "wall_mean": 0.008040524781551577,
+              "estimated_signed_error": 3.6237573770556694e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3211175709433397e-06,
+              "wall_mean": 0.008040560363455785,
+              "estimated_signed_error": 6.556695590847477e-10
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 8.15452249898912e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 0,
+      "policy": "guarded",
+      "seconds": 2.453670182003407,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16562962599709863,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.00759240304113736,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": 9.120607165678588e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": 1.4661521211274214e-10
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.9310755372755346e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": 18.92702656778046,
+          "dual_seconds": 0.16560569000284886,
+          "history": [
+            {
+              "relative_residual": 1.633733277289308,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": -0.0015417781452114585,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.003609453234787924,
+              "wall_mean": 0.0060509918662060135,
+              "estimated_signed_error": -3.671168953274682e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.297707954879168e-06,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": -2.793243780842875e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 4.6164553151341266e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": 12.207434050149187,
+          "dual_seconds": 0.16635236400179565,
+          "history": [
+            {
+              "relative_residual": 0.5226644931938976,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": 0.0008196314064312108,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002344042261187179,
+              "wall_mean": 0.006869537291507569,
+              "estimated_signed_error": 7.216574781262232e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.034239095319843e-06,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 3.1402864259190864e-09
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 4.570841238452694e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": 0.8272471650955963,
+          "dual_seconds": 0.16600747499614954,
+          "history": [
+            {
+              "relative_residual": 0.044348251154654066,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 6.504697476732762e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020566536451729154,
+              "wall_mean": 0.006935257622396102,
+              "estimated_signed_error": 4.516107048259355e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.5364582839432787e-07,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 4.0361241662674313e-10
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 5.819678087085531e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": 9.385330374070776,
+          "dual_seconds": 0.16567595199740026,
+          "history": [
+            {
+              "relative_residual": 0.43284963511422764,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 0.0008682369509944153,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804027869150693,
+              "wall_mean": 0.007803045637185204,
+              "estimated_signed_error": 4.936936633849911e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.610435080041349e-06,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 5.591924364422582e-09
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.165881991719828e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": 1.3241273566183467,
+          "dual_seconds": 0.1652826420031488,
+          "history": [
+            {
+              "relative_residual": 0.05851630953610342,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 0.00011497321155803265,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933985355859249,
+              "wall_mean": 0.007918463970702713,
+              "estimated_signed_error": 4.2979779556722236e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0346928016060534e-06,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 5.49674750741388e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.941643892902966e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": 1.4060758949659742,
+          "dual_seconds": 0.16579749100492336,
+          "history": [
+            {
+              "relative_residual": 0.06006847204543194,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 0.00012205461831781318,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588765494685394,
+              "wall_mean": 0.008040524781551577,
+              "estimated_signed_error": 3.6237573770556694e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3211175709433397e-06,
+              "wall_mean": 0.008040560363455785,
+              "estimated_signed_error": 6.556695590847477e-10
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 8.15452249898912e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 1,
+      "policy": "fresh",
+      "seconds": 2.4505313399931765,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1658933810031158,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.00759240304113736,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": 9.120607165678588e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": 1.4661521211274214e-10
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.9310755372755346e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16545349399530096,
+          "history": [
+            {
+              "relative_residual": 1.633733277289308,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": -0.0015417781452114585,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.003609453234787924,
+              "wall_mean": 0.0060509918662060135,
+              "estimated_signed_error": -3.671168953274682e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.297707954879168e-06,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": -2.793243780842875e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 4.6164553151341266e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16547928199724993,
+          "history": [
+            {
+              "relative_residual": 0.5226644931938976,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": 0.0008196314064312108,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002344042261187179,
+              "wall_mean": 0.006869537291507569,
+              "estimated_signed_error": 7.216574781262232e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.034239095319843e-06,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 3.1402864259190864e-09
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 4.570841238452694e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.165926182999101,
+          "history": [
+            {
+              "relative_residual": 0.044348251154654066,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 6.504697476732762e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020566536451729154,
+              "wall_mean": 0.006935257622396102,
+              "estimated_signed_error": 4.516107048259355e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.5364582839432787e-07,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 4.0361241662674313e-10
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 5.819678087085531e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16529765999439405,
+          "history": [
+            {
+              "relative_residual": 0.43284963511422764,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 0.0008682369509944153,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804027869150693,
+              "wall_mean": 0.007803045637185204,
+              "estimated_signed_error": 4.936936633849911e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.610435080041349e-06,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 5.591924364422582e-09
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.165881991719828e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16466372899594717,
+          "history": [
+            {
+              "relative_residual": 0.05851630953610342,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 0.00011497321155803265,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933985355859249,
+              "wall_mean": 0.007918463970702713,
+              "estimated_signed_error": 4.2979779556722236e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0346928016060534e-06,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 5.49674750741388e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.941643892902966e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16527130100439535,
+          "history": [
+            {
+              "relative_residual": 0.06006847204543194,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 0.00012205461831781318,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588765494685394,
+              "wall_mean": 0.008040524781551577,
+              "estimated_signed_error": 3.6237573770556694e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3211175709433397e-06,
+              "wall_mean": 0.008040560363455785,
+              "estimated_signed_error": 6.556695590847477e-10
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 8.15452249898912e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 1,
+      "policy": "guarded",
+      "seconds": 2.4545152810023865,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16564841000217712,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.00759240304113736,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": 9.120607165678588e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": 1.4661521211274214e-10
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.9310755372755346e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": 18.92702656778046,
+          "dual_seconds": 0.1655808840005193,
+          "history": [
+            {
+              "relative_residual": 1.633733277289308,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": -0.0015417781452114585,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.003609453234787924,
+              "wall_mean": 0.0060509918662060135,
+              "estimated_signed_error": -3.671168953274682e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.297707954879168e-06,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": -2.793243780842875e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 4.6164553151341266e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": 12.207434050149187,
+          "dual_seconds": 0.16577804400003515,
+          "history": [
+            {
+              "relative_residual": 0.5226644931938976,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": 0.0008196314064312108,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002344042261187179,
+              "wall_mean": 0.006869537291507569,
+              "estimated_signed_error": 7.216574781262232e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.034239095319843e-06,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 3.1402864259190864e-09
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 4.570841238452694e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": 0.8272471650955963,
+          "dual_seconds": 0.1667273290004232,
+          "history": [
+            {
+              "relative_residual": 0.044348251154654066,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 6.504697476732762e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020566536451729154,
+              "wall_mean": 0.006935257622396102,
+              "estimated_signed_error": 4.516107048259355e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.5364582839432787e-07,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 4.0361241662674313e-10
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 5.819678087085531e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": 9.385330374070776,
+          "dual_seconds": 0.16525032299978193,
+          "history": [
+            {
+              "relative_residual": 0.43284963511422764,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 0.0008682369509944153,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804027869150693,
+              "wall_mean": 0.007803045637185204,
+              "estimated_signed_error": 4.936936633849911e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.610435080041349e-06,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 5.591924364422582e-09
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.165881991719828e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": 1.3241273566183467,
+          "dual_seconds": 0.16535765300068306,
+          "history": [
+            {
+              "relative_residual": 0.05851630953610342,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 0.00011497321155803265,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933985355859249,
+              "wall_mean": 0.007918463970702713,
+              "estimated_signed_error": 4.2979779556722236e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0346928016060534e-06,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 5.49674750741388e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.941643892902966e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": 1.4060758949659742,
+          "dual_seconds": 0.16528594900591997,
+          "history": [
+            {
+              "relative_residual": 0.06006847204543194,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 0.00012205461831781318,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588765494685394,
+              "wall_mean": 0.008040524781551577,
+              "estimated_signed_error": 3.6237573770556694e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3211175709433397e-06,
+              "wall_mean": 0.008040560363455785,
+              "estimated_signed_error": 6.556695590847477e-10
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 8.15452249898912e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 1,
+      "policy": "residual",
+      "seconds": 1.4568807980031124,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 9,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.148410945340336e-09,
+              "wall_mean": 0.0075924030401992686,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.331321904639885e-11,
+              "wall_mean": 0.007592403041136921,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 4.0212740303389775e-14,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.6337331878506343,
+              "wall_mean": 0.007592403041136921,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0036095258094195875,
+              "wall_mean": 0.006050989140210579,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.299871152917134e-06,
+              "wall_mean": 0.006050627553689358,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 9.963357034892977e-09,
+              "wall_mean": 0.006050624750996962,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4649346543536093e-11,
+              "wall_mean": 0.006050624749320327,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 1.6081089771535652e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.5226642330252043,
+              "wall_mean": 0.006050624749320327,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0023439980794232665,
+              "wall_mean": 0.006869535948691148,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.027269648399961e-06,
+              "wall_mean": 0.006870255809276179,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3453286855333227e-08,
+              "wall_mean": 0.006870258947862672,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.349029120380046e-11,
+              "wall_mean": 0.006870258948970067,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 2.255181768363272e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.04434788093793286,
+              "wall_mean": 0.006870258948970067,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020564214504863537,
+              "wall_mean": 0.006935257496327658,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.537738635390745e-07,
+              "wall_mean": 0.006935302379582287,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.403835844659728e-09,
+              "wall_mean": 0.006935302783171488,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.61690829500375e-12,
+              "wall_mean": 0.006935302783463681,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 4.0508464548107544e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.4328495935901777,
+              "wall_mean": 0.006935302783463681,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804116792726583,
+              "wall_mean": 0.0078030440461923055,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.618049449119037e-06,
+              "wall_mean": 0.007803533736707017,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.8644676757756e-08,
+              "wall_mean": 0.007803539330368207,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 8.94426067922863e-11,
+              "wall_mean": 0.007803539330792095,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.220401342596758e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.05851559306278716,
+              "wall_mean": 0.007803539330792095,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933734420563805,
+              "wall_mean": 0.007918463937345136,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0341206267625226e-06,
+              "wall_mean": 0.007918506400100108,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.5748434890944863e-09,
+              "wall_mean": 0.007918506950370255,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1410507686441348e-11,
+              "wall_mean": 0.007918506950476856,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.596259141817353e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.06006844928890146,
+              "wall_mean": 0.007918506950476856,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588762608258897,
+              "wall_mean": 0.008040524805221171,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.321571770657976e-06,
+              "wall_mean": 0.008040560362173713,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.5268513853612195e-09,
+              "wall_mean": 0.00804056101875179,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.805289978119854e-11,
+              "wall_mean": 0.008040561019119435,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 7.098062215296359e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 2,
+      "policy": "guarded",
+      "seconds": 2.4516180630016606,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1656057799991686,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.00759240304113736,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": 9.120607165678588e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": 1.4661521211274214e-10
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.9310755372755346e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": 18.92702656778046,
+          "dual_seconds": 0.16532634499890264,
+          "history": [
+            {
+              "relative_residual": 1.633733277289308,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": -0.0015417781452114585,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.003609453234787924,
+              "wall_mean": 0.0060509918662060135,
+              "estimated_signed_error": -3.671168953274682e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.297707954879168e-06,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": -2.793243780842875e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 4.6164553151341266e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": 12.207434050149187,
+          "dual_seconds": 0.16595262299961178,
+          "history": [
+            {
+              "relative_residual": 0.5226644931938976,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": 0.0008196314064312108,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002344042261187179,
+              "wall_mean": 0.006869537291507569,
+              "estimated_signed_error": 7.216574781262232e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.034239095319843e-06,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 3.1402864259190864e-09
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 4.570841238452694e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": 0.8272471650955963,
+          "dual_seconds": 0.16589977299736347,
+          "history": [
+            {
+              "relative_residual": 0.044348251154654066,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 6.504697476732762e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020566536451729154,
+              "wall_mean": 0.006935257622396102,
+              "estimated_signed_error": 4.516107048259355e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.5364582839432787e-07,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 4.0361241662674313e-10
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 5.819678087085531e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": 9.385330374070776,
+          "dual_seconds": 0.16501189300470287,
+          "history": [
+            {
+              "relative_residual": 0.43284963511422764,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 0.0008682369509944153,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804027869150693,
+              "wall_mean": 0.007803045637185204,
+              "estimated_signed_error": 4.936936633849911e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.610435080041349e-06,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 5.591924364422582e-09
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.165881991719828e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": 1.3241273566183467,
+          "dual_seconds": 0.16503676000138512,
+          "history": [
+            {
+              "relative_residual": 0.05851630953610342,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 0.00011497321155803265,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933985355859249,
+              "wall_mean": 0.007918463970702713,
+              "estimated_signed_error": 4.2979779556722236e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0346928016060534e-06,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 5.49674750741388e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.941643892902966e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": 1.4060758949659742,
+          "dual_seconds": 0.16598481300025014,
+          "history": [
+            {
+              "relative_residual": 0.06006847204543194,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 0.00012205461831781318,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588765494685394,
+              "wall_mean": 0.008040524781551577,
+              "estimated_signed_error": 3.6237573770556694e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3211175709433397e-06,
+              "wall_mean": 0.008040560363455785,
+              "estimated_signed_error": 6.556695590847477e-10
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 8.15452249898912e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 2,
+      "policy": "residual",
+      "seconds": 1.4560739119988284,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 9,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.148410945340336e-09,
+              "wall_mean": 0.0075924030401992686,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.331321904639885e-11,
+              "wall_mean": 0.007592403041136921,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 4.0212740303389775e-14,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 1.6337331878506343,
+              "wall_mean": 0.007592403041136921,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0036095258094195875,
+              "wall_mean": 0.006050989140210579,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.299871152917134e-06,
+              "wall_mean": 0.006050627553689358,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 9.963357034892977e-09,
+              "wall_mean": 0.006050624750996962,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.4649346543536093e-11,
+              "wall_mean": 0.006050624749320327,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 1.6081089771535652e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.5226642330252043,
+              "wall_mean": 0.006050624749320327,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0023439980794232665,
+              "wall_mean": 0.006869535948691148,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.027269648399961e-06,
+              "wall_mean": 0.006870255809276179,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3453286855333227e-08,
+              "wall_mean": 0.006870258947862672,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.349029120380046e-11,
+              "wall_mean": 0.006870258948970067,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 2.255181768363272e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.04434788093793286,
+              "wall_mean": 0.006870258948970067,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020564214504863537,
+              "wall_mean": 0.006935257496327658,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.537738635390745e-07,
+              "wall_mean": 0.006935302379582287,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.403835844659728e-09,
+              "wall_mean": 0.006935302783171488,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.61690829500375e-12,
+              "wall_mean": 0.006935302783463681,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 4.0508464548107544e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.4328495935901777,
+              "wall_mean": 0.006935302783463681,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804116792726583,
+              "wall_mean": 0.0078030440461923055,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.618049449119037e-06,
+              "wall_mean": 0.007803533736707017,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.8644676757756e-08,
+              "wall_mean": 0.007803539330368207,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 8.94426067922863e-11,
+              "wall_mean": 0.007803539330792095,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.220401342596758e-12,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.05851559306278716,
+              "wall_mean": 0.007803539330792095,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933734420563805,
+              "wall_mean": 0.007918463937345136,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0341206267625226e-06,
+              "wall_mean": 0.007918506400100108,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 3.5748434890944863e-09,
+              "wall_mean": 0.007918506950370255,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.1410507686441348e-11,
+              "wall_mean": 0.007918506950476856,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.596259141817353e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "residual",
+          "corrections": 4,
+          "arnoldi_steps": 8,
+          "dual_refresh": false,
+          "dual_anchor_Re": null,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.0,
+          "history": [
+            {
+              "relative_residual": 0.06006844928890146,
+              "wall_mean": 0.007918506950476856,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588762608258897,
+              "wall_mean": 0.008040524805221171,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.321571770657976e-06,
+              "wall_mean": 0.008040560362173713,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 5.5268513853612195e-09,
+              "wall_mean": 0.00804056101875179,
+              "estimated_signed_error": null,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.805289978119854e-11,
+              "wall_mean": 0.008040561019119435,
+              "estimated_signed_error": null
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 7.098062215296359e-13,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "order": "reverse",
+      "repeat": 2,
+      "policy": "fresh",
+      "seconds": 2.4523791060055373,
+      "cases": [
+        {
+          "Re": 120.0,
+          "source": "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 5,
+          "dual_refresh": true,
+          "dual_anchor_Re": 120.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16630103700299514,
+          "history": [
+            {
+              "relative_residual": 1.0,
+              "wall_mean": 0.0,
+              "estimated_signed_error": 0.00759240304113736,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0008402691395708021,
+              "wall_mean": 0.007592311835065755,
+              "estimated_signed_error": 9.120607165678588e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 2.1202096605983135e-06,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": 1.4661521211274214e-10
+            }
+          ],
+          "reference_wall_mean": 0.007592403041137227,
+          "true_relative_goal_error": 1.9310755372755346e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 250.0,
+          "source": "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 250.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.166200628002116,
+          "history": [
+            {
+              "relative_residual": 1.633733277289308,
+              "wall_mean": 0.007592402894522189,
+              "estimated_signed_error": -0.0015417781452114585,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.003609453234787924,
+              "wall_mean": 0.0060509918662060135,
+              "estimated_signed_error": -3.671168953274682e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.297707954879168e-06,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": -2.793243780842875e-09
+            }
+          ],
+          "reference_wall_mean": 0.006050624749310597,
+          "true_relative_goal_error": 4.6164553151341266e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 165.0,
+          "source": "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 165.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1661806109987083,
+          "history": [
+            {
+              "relative_residual": 0.5226644931938976,
+              "wall_mean": 0.006050627542554476,
+              "estimated_signed_error": 0.0008196314064312108,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.002344042261187179,
+              "wall_mean": 0.006869537291507569,
+              "estimated_signed_error": 7.216574781262232e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 6.034239095319843e-06,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 3.1402864259190864e-09
+            }
+          ],
+          "reference_wall_mean": 0.006870258948985561,
+          "true_relative_goal_error": 4.570841238452694e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 160.0,
+          "source": "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 160.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.1650601139990613,
+          "history": [
+            {
+              "relative_residual": 0.044348251154654066,
+              "wall_mean": 0.006870255808699269,
+              "estimated_signed_error": 6.504697476732762e-05,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.00020566536451729154,
+              "wall_mean": 0.006935257622396102,
+              "estimated_signed_error": 4.516107048259355e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 4.5364582839432787e-07,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 4.0361241662674313e-10
+            }
+          ],
+          "reference_wall_mean": 0.00693530278346649,
+          "true_relative_goal_error": 5.819678087085531e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 110.0,
+          "source": "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 110.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16502965700055938,
+          "history": [
+            {
+              "relative_residual": 0.43284963511422764,
+              "wall_mean": 0.006935302379854194,
+              "estimated_signed_error": 0.0008682369509944153,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0026804027869150693,
+              "wall_mean": 0.007803045637185204,
+              "estimated_signed_error": 4.936936633849911e-07,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 7.610435080041349e-06,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 5.591924364422582e-09
+            }
+          ],
+          "reference_wall_mean": 0.00780353933084844,
+          "true_relative_goal_error": 7.165881991719828e-07,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 105.0,
+          "source": "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 105.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16448413200123468,
+          "history": [
+            {
+              "relative_residual": 0.05851630953610342,
+              "wall_mean": 0.0078035337389242435,
+              "estimated_signed_error": 0.00011497321155803265,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0003933985355859249,
+              "wall_mean": 0.007918463970702713,
+              "estimated_signed_error": 4.2979779556722236e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.0346928016060534e-06,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 5.49674750741388e-10
+            }
+          ],
+          "reference_wall_mean": 0.007918506950482079,
+          "true_relative_goal_error": 6.941643892902966e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        },
+        {
+          "Re": 100.0,
+          "source": "runs/gpu_sequence/upstream_re100_200x32/thermal_system",
+          "stop": "goal",
+          "corrections": 2,
+          "arnoldi_steps": 4,
+          "dual_refresh": true,
+          "dual_anchor_Re": 100.0,
+          "candidate_dual_defect": null,
+          "dual_seconds": 0.16533615299704252,
+          "history": [
+            {
+              "relative_residual": 0.06006847204543194,
+              "wall_mean": 0.007918506400807525,
+              "estimated_signed_error": 0.00012205461831781318,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 0.0004588765494685394,
+              "wall_mean": 0.008040524781551577,
+              "estimated_signed_error": 3.6237573770556694e-08,
+              "inner_info": 0
+            },
+            {
+              "relative_residual": 1.3211175709433397e-06,
+              "wall_mean": 0.008040560363455785,
+              "estimated_signed_error": 6.556695590847477e-10
+            }
+          ],
+          "reference_wall_mean": 0.008040561019125142,
+          "true_relative_goal_error": 8.15452249898912e-08,
+          "unsafe_goal_accept": false,
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

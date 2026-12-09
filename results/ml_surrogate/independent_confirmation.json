@@ -1,0 +1,27 @@
+{
+  "independent_point": {
+    "delta_L": 1,
+    "power_hat": 3375000,
+    "mesh": "400x64"
+  },
+  "frozen_prediction_checksums_verified": true,
+  "results": [
+    {
+      "target": "theta_peak",
+      "prediction": 0.014762847413768224,
+      "CFD": 0.014856024544980882,
+      "error_percent": 0.6272009778291454,
+      "posterior_std": 0.0004911560440506054,
+      "source_folder": "runs/placement_extension/check1_400x64_re104.2325596"
+    },
+    {
+      "target": "theta_mean",
+      "prediction": 0.008012400161427291,
+      "CFD": 0.007982686886493435,
+      "error_percent": 0.3722214757556186,
+      "posterior_std": 5.7753226153440404e-05,
+      "source_folder": "runs/placement_extension/check1_400x64_re104.2325596"
+    }
+  ],
+  "scope": "Independent confirmation of a supplementary interpolation model at the same CFD mesh; not physical validation or a simulation-savings claim."
+}

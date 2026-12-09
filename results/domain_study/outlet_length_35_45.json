@@ -1,0 +1,566 @@
+[
+ {
+  "length": 35.0,
+  "layout": "straight",
+  "alpha": 0.6,
+  "results": {
+   "5": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 1.2367897035705633,
+    "dp": 21.000000000003514,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -1.650368211984741e-13,
+    "theta_max": 1.0,
+    "N_thermal": 0.44373485827967124
+   },
+   "25": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 2.326179905824514,
+    "dp": 4.200000000000238,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -2.6899467588619786e-08,
+    "theta_max": 1.0,
+    "N_thermal": 1.0894695351475068
+   },
+   "50": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 2.961136872385922,
+    "dp": 2.1000000000001373,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.710443177622962e-07,
+    "theta_max": 1.0,
+    "N_thermal": 1.4193188676296666
+   },
+   "75": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 3.4058571309707513,
+    "dp": 1.400000000000081,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -3.803119237267022e-06,
+    "theta_max": 1.0,
+    "N_thermal": 1.6374604811457978
+   },
+   "100": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 3.7596808271172155,
+    "dp": 1.0500000000000416,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -1.191930027113317e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.8097200865281473
+   },
+   "125": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.058368341509438,
+    "dp": 0.840000000000007,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -2.9297748255835233e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.9549675163448765
+   },
+   "150": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.319397352660895,
+    "dp": 0.7000000000000446,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -4.527491904075451e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.0818533550540015
+   },
+   "175": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.5527770847554745,
+    "dp": 0.6000000000000184,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -5.775818621737065e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.195273085226943
+   },
+   "200": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.764838144023057,
+    "dp": 0.5250000000000303,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.343067409474887e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.29831541089071
+   },
+   "225": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.959868902117478,
+    "dp": 0.4666666666666937,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.382309562654423e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.393070787489724
+   },
+   "250": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.140924628640449,
+    "dp": 0.4200000000000043,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.278900882527726e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.481027771592987
+   },
+   "275": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.310268025487117,
+    "dp": 0.38181818181819244,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.252047827254569e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.5632883333548895
+   },
+   "300": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.4696270827275955,
+    "dp": 0.3500000000000076,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.336064575426574e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.6406937636909067
+   },
+   "325": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.6203547948020045,
+    "dp": 0.3230769230769291,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.86286258487663e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.713902612230624
+   },
+   "350": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.763532698470293,
+    "dp": 0.3000000000000081,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.157413963950122e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.7834411868939624
+   },
+   "375": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.9000405569270775,
+    "dp": 0.28000000000002206,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -5.8907867894644366e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.8497375280578248
+   },
+   "400": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.0306047569807175,
+    "dp": 0.2625000000000191,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -5.65551051685167e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.91314499650182
+   }
+  },
+  "seconds": 5.3465907699992385
+ },
+ {
+  "length": 35.0,
+  "layout": "I",
+  "alpha": 0.6,
+  "error": "batched Newton did not converge: [0.00060623]"
+ },
+ {
+  "length": 35.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "error": "batched Newton did not converge: [0.00048857]"
+ },
+ {
+  "length": 35.0,
+  "layout": "III",
+  "alpha": 0.6,
+  "results": {
+   "5": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 1.4409639929179645,
+    "dp": 72.22767519426836,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -1.130004371122458e-13,
+    "theta_max": 1.0,
+    "N_thermal": 0.4731970976354541
+   },
+   "25": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 3.0139378751537946,
+    "dp": 18.84818866897143,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.001226836261798911,
+    "theta_max": 1.000147285067855,
+    "N_thermal": 1.3587828816525407
+   },
+   "50": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.09594932576901,
+    "dp": 11.06904154929193,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.004516064447641125,
+    "theta_max": 1.0036603808212676,
+    "N_thermal": 1.9278747860871637
+   },
+   "75": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.87349417240815,
+    "dp": 8.215216165030826,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.006197285451659946,
+    "theta_max": 1.0068702876029836,
+    "N_thermal": 2.3168067072363474
+   },
+   "100": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.505382779098211,
+    "dp": 6.763281260519227,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.009718257451726461,
+    "theta_max": 1.0088474216608578,
+    "N_thermal": 2.6277672287809146
+   },
+   "125": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.048505993652129,
+    "dp": 5.922015623512285,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.015090552405998289,
+    "theta_max": 1.0127367487795031,
+    "N_thermal": 2.8954849180774267
+   },
+   "150": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.529210592054939,
+    "dp": 5.398746792548263,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.019142208359654685,
+    "theta_max": 1.0171743176861006,
+    "N_thermal": 3.1351197983970134
+   },
+   "175": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.9627765977453615,
+    "dp": 5.05708431041152,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.022285123794911217,
+    "theta_max": 1.021454634592867,
+    "N_thermal": 3.355114450968087
+   },
+   "200": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 7.3594144950897915,
+    "dp": 4.824100888830836,
+    "outlet_backflow_fraction": 0.2923076923076923,
+    "theta_min": -0.024554520932025273,
+    "theta_max": 1.0253856384959836,
+    "N_thermal": 3.5610526627422736
+   },
+   "225": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 7.726205061416084,
+    "dp": 4.6587169091194625,
+    "outlet_backflow_fraction": 0.4,
+    "theta_min": -0.02626683574424642,
+    "theta_max": 1.0289036272690393,
+    "N_thermal": 3.7570611921559474
+   },
+   "250": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 8.067840408395874,
+    "dp": 4.536410296296813,
+    "outlet_backflow_fraction": 0.4461538461538462,
+    "theta_min": -0.027691087357497122,
+    "theta_max": 1.0319440418808408,
+    "N_thermal": 3.946417185811365
+   },
+   "275": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 8.388381949865845,
+    "dp": 4.442538215375193,
+    "outlet_backflow_fraction": 0.47692307692307695,
+    "theta_min": -0.028787948024436547,
+    "theta_max": 1.0344509234680461,
+    "N_thermal": 4.131613520683072
+   },
+   "300": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 8.690451788845019,
+    "dp": 4.3685633008637605,
+    "outlet_backflow_fraction": 0.5076923076923077,
+    "theta_min": -0.02964586558925915,
+    "theta_max": 1.0363907644707295,
+    "N_thermal": 4.314868947039515
+   },
+   "325": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 8.976671791043131,
+    "dp": 4.307607145352464,
+    "outlet_backflow_fraction": 0.5230769230769231,
+    "theta_min": -0.030326120023648134,
+    "theta_max": 1.03776538927367,
+    "N_thermal": 4.497731378882422
+   },
+   "350": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 9.248979384906017,
+    "dp": 4.2562366047411215,
+    "outlet_backflow_fraction": 0.5230769230769231,
+    "theta_min": -0.030873393440130025,
+    "theta_max": 1.038619578100366,
+    "N_thermal": 4.681555200169033
+   },
+   "375": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 9.508852827683215,
+    "dp": 4.211922370549035,
+    "outlet_backflow_fraction": 0.5538461538461539,
+    "theta_min": -0.03132759414166347,
+    "theta_max": 1.0462273741366768,
+    "N_thermal": 4.867482695698617
+   },
+   "400": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 9.757520710219197,
+    "dp": 4.172931351814988,
+    "outlet_backflow_fraction": 0.5538461538461539,
+    "theta_min": -0.03182042867496031,
+    "theta_max": 1.0532648256936081,
+    "N_thermal": 5.056450286396297
+   }
+  },
+  "seconds": 9.903697733998342
+ },
+ {
+  "length": 45.0,
+  "layout": "straight",
+  "alpha": 0.6,
+  "results": {
+   "5": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 1.2367897035705482,
+    "dp": 27.00000000000469,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -1.6503682119846317e-13,
+    "theta_max": 1.0,
+    "N_thermal": 0.3451272194242783
+   },
+   "25": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 2.326179905824508,
+    "dp": 5.400000000000311,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -2.6899467588614833e-08,
+    "theta_max": 1.0,
+    "N_thermal": 0.8545694959220461
+   },
+   "50": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 2.9611368723859215,
+    "dp": 2.7000000000001796,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.710443177622699e-07,
+    "theta_max": 1.0,
+    "N_thermal": 1.1268771564807656
+   },
+   "75": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 3.405857130970762,
+    "dp": 1.8000000000001186,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -3.803119237266931e-06,
+    "theta_max": 1.0,
+    "N_thermal": 1.303405406960689
+   },
+   "100": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 3.7596808271172186,
+    "dp": 1.3500000000000716,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -1.191930027113376e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.4410785452237753
+   },
+   "125": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.0583683415094525,
+    "dp": 1.0800000000000172,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -2.929774825583555e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.5568123354356174
+   },
+   "150": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.319397352660895,
+    "dp": 0.9000000000000605,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -4.527491904075349e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.657853724209034
+   },
+   "175": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.55277708475547,
+    "dp": 0.7714285714285974,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -5.7758186217369756e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.7481599202623725
+   },
+   "200": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.7648381440230745,
+    "dp": 0.6750000000000489,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.343067409474906e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.830200204528559
+   },
+   "225": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.959868902117479,
+    "dp": 0.6000000000000387,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.38230956265439e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.9056410681187355
+   },
+   "250": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.140924628640441,
+    "dp": 0.5400000000000175,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.278900882527658e-05,
+    "theta_max": 1.0,
+    "N_thermal": 1.9756683380117148
+   },
+   "275": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.310268025487145,
+    "dp": 0.49090909090911394,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.252047827254661e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.0411596980813798
+   },
+   "300": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.469627082727608,
+    "dp": 0.4500000000000134,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -7.336064575426645e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.102785154092086
+   },
+   "325": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.62035479480198,
+    "dp": 0.4153846153846261,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.862862584876598e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.1610691501536445
+   },
+   "350": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.763532698470317,
+    "dp": 0.38571428571430777,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -6.15741396395018e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.2164308025705717
+   },
+   "375": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.9000405569270695,
+    "dp": 0.36000000000003507,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -5.8907867894644536e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.2692109638456475
+   },
+   "400": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.030604756980734,
+    "dp": 0.3375000000000294,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -5.655510516851633e-05,
+    "theta_max": 1.0,
+    "N_thermal": 2.319691011488098
+   }
+  },
+  "seconds": 6.298749985000541
+ },
+ {
+  "length": 45.0,
+  "layout": "I",
+  "alpha": 0.6,
+  "error": "ALLOC_FAILED (2)"
+ },
+ {
+  "length": 45.0,
+  "layout": "II",
+  "alpha": 0.6,
+  "error": "ALLOC_FAILED (2)"
+ },
+ {
+  "length": 45.0,
+  "layout": "III",
+  "alpha": 0.6,
+  "error": "ALLOC_FAILED (2)"
+ }
+]

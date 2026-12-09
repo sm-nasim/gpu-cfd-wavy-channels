@@ -1,0 +1,334 @@
+{
+ "rows": [
+  {
+   "mesh": "200x32",
+   "tier": "hybrid",
+   "trial": 0,
+   "seconds": 30.96,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "hybrid_reuse",
+   "trial": 0,
+   "seconds": 22.82,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "hybrid_reuse",
+   "trial": 1,
+   "seconds": 22.82,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "hybrid",
+   "trial": 1,
+   "seconds": 30.93,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "hybrid",
+   "trial": 2,
+   "seconds": 31.17,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "hybrid_reuse",
+   "trial": 2,
+   "seconds": 22.82,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "hybrid",
+   "trial": 0,
+   "seconds": 104.26,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "hybrid_reuse",
+   "trial": 0,
+   "seconds": 79.59,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "hybrid_reuse",
+   "trial": 1,
+   "seconds": 78.63,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "hybrid",
+   "trial": 1,
+   "seconds": 105.97,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "hybrid",
+   "trial": 2,
+   "seconds": 107.1,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "hybrid_reuse",
+   "trial": 2,
+   "seconds": 78.87,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid",
+   "trial": 0,
+   "seconds": 257.35,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid_reuse",
+   "trial": 0,
+   "seconds": 197.36,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid_reuse",
+   "trial": 1,
+   "seconds": 195.88,
+   "source": "earlier log"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid",
+   "trial": 0,
+   "seconds": 258.47823703200083,
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid_reuse",
+   "trial": 0,
+   "seconds": 197.80474472900096,
+   "source": "this run"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "gpu_resident",
+   "trial": 0,
+   "seconds": 3.0059989470009896,
+   "Nu": [
+    1.326280484098595,
+    2.490999562496712,
+    3.187725900177094,
+    4.217091751775732,
+    5.002763502459601,
+    5.603923383674008,
+    6.071798101743623,
+    7.085880222423155
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "gpu_resident",
+   "trial": 0,
+   "seconds": 6.646189899998717,
+   "Nu": [
+    1.3276406947560218,
+    2.496340978935576,
+    3.1960914461254113,
+    4.21565915003318,
+    5.015922419827724,
+    5.683768397059285,
+    6.260434025940752,
+    7.670628549913343
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "gpu_resident",
+   "trial": 0,
+   "seconds": 14.514394564999748,
+   "Nu": [
+    1.3279035910692343,
+    2.497201859042947,
+    3.1977978248860723,
+    4.2176998542616735,
+    5.015329208361959,
+    5.678051255976607,
+    6.248957968960863,
+    7.645275227867758
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid",
+   "trial": 1,
+   "seconds": 259.0463582760003,
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid_reuse",
+   "trial": 1,
+   "seconds": 197.93737246599994,
+   "source": "this run"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "gpu_resident",
+   "trial": 1,
+   "seconds": 3.020077723000213,
+   "Nu": [
+    1.3262804840985996,
+    2.490999562496679,
+    3.1877259001770786,
+    4.217091751775747,
+    5.002763502459591,
+    5.603923383674015,
+    6.071798101743617,
+    7.0858802224231345
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "gpu_resident",
+   "trial": 1,
+   "seconds": 6.713291575999392,
+   "Nu": [
+    1.3276406947560118,
+    2.4963409789355406,
+    3.19609144612543,
+    4.215659150033178,
+    5.015922419827771,
+    5.683768397059277,
+    6.260434025940778,
+    7.670628549913315
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "gpu_resident",
+   "trial": 1,
+   "seconds": 14.475909787999626,
+   "Nu": [
+    1.327903591069271,
+    2.4972018590430154,
+    3.1977978248860635,
+    4.217699854261731,
+    5.015329208361988,
+    5.678051255976533,
+    6.248957968960891,
+    7.645275227867713
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid",
+   "trial": 2,
+   "seconds": 258.519149361,
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "hybrid_reuse",
+   "trial": 2,
+   "seconds": 197.3617270520008,
+   "source": "this run"
+  },
+  {
+   "mesh": "200x32",
+   "tier": "gpu_resident",
+   "trial": 2,
+   "seconds": 3.016598217000137,
+   "Nu": [
+    1.3262804840986047,
+    2.4909995624966843,
+    3.187725900177076,
+    4.217091751775743,
+    5.002763502459582,
+    5.603923383674016,
+    6.071798101743623,
+    7.085880222423131
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "400x64",
+   "tier": "gpu_resident",
+   "trial": 2,
+   "seconds": 6.697529693999968,
+   "Nu": [
+    1.3276406947559802,
+    2.496340978935576,
+    3.1960914461254286,
+    4.215659150033191,
+    5.015922419827743,
+    5.683768397059285,
+    6.260434025940748,
+    7.67062854991332
+   ],
+   "source": "this run"
+  },
+  {
+   "mesh": "600x96",
+   "tier": "gpu_resident",
+   "trial": 2,
+   "seconds": 14.37521826900047,
+   "Nu": [
+    1.3279035910692465,
+    2.497201859042984,
+    3.1977978248860235,
+    4.217699854261709,
+    5.015329208361995,
+    5.678051255976551,
+    6.248957968960922,
+    7.645275227867745
+   ],
+   "source": "this run"
+  }
+ ],
+ "summary": {
+  "200x32": {
+   "median_seconds": {
+    "hybrid": 30.96,
+    "hybrid_reuse": 22.82,
+    "gpu_resident": 3.016598217000137
+   },
+   "speedup_resident_vs_hybrid": 10.263216302895067,
+   "speedup_resident_vs_reuse": 7.564812533335448
+  },
+  "400x64": {
+   "median_seconds": {
+    "hybrid": 105.97,
+    "hybrid_reuse": 78.87,
+    "gpu_resident": 6.697529693999968
+   },
+   "speedup_resident_vs_hybrid": 15.82225161240181,
+   "speedup_resident_vs_reuse": 11.775983624328875
+  },
+  "600x96": {
+   "median_seconds": {
+    "hybrid": 258.4986931965004,
+    "hybrid_reuse": 197.3617270520008,
+    "gpu_resident": 14.475909787999626
+   },
+   "speedup_resident_vs_hybrid": 17.857163866190508,
+   "speedup_resident_vs_reuse": 13.633804710195939
+  }
+ },
+ "note": "process wall time incl. Python start-up, imports, mesh, setup"
+}

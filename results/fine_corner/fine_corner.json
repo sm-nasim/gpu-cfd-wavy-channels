@@ -1,0 +1,55 @@
+[
+ {
+  "mesh": "800x128",
+  "layout": "straight",
+  "alpha": 0.4,
+  "triangles": 207872,
+  "results": {
+   "250": {
+    "Nu": 5.1408556737987965,
+    "N": 3.3028696806336844
+   },
+   "400": {
+    "Nu": 6.030523098891479,
+    "N": 3.8782762668528
+   }
+  },
+  "seconds": 18.39286401100071
+ },
+ {
+  "mesh": "800x128",
+  "layout": "I",
+  "alpha": 0.6,
+  "error": "ALLOC_FAILED (2)"
+ },
+ {
+  "mesh": "800x128",
+  "layout": "II",
+  "alpha": 0.6,
+  "error": "ALLOC_FAILED (2)"
+ },
+ {
+  "mesh": "800x128",
+  "layout": "III",
+  "alpha": 0.6,
+  "error": "ALLOC_FAILED (2)"
+ },
+ {
+  "mesh": "1000x160",
+  "layout": "straight",
+  "alpha": 0.4,
+  "error": "Out of memory allocating 219,340,800 bytes (allocated so far: 3,536,162,816 bytes)."
+ },
+ {
+  "mesh": "1000x160",
+  "layout": "I",
+  "alpha": 0.6,
+  "error": "Out of memory allocating 337,413,632 bytes (allocated so far: 3,468,988,928 bytes)."
+ },
+ {
+  "mesh": "1000x160",
+  "layout": "II",
+  "alpha": 0.6,
+  "error": "Out of memory allocating 337,413,632 bytes (allocated so far: 3,468,988,928 bytes)."
+ }
+]

@@ -1,0 +1,90 @@
+{
+ "length": 45.0,
+ "layout": "I",
+ "alpha": 0.6,
+ "results": {
+  "25": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 2.646064995601074,
+   "dp": 13.055369075264998,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.001226836234916649,
+   "theta_max": 1.0003600289677053,
+   "N_thermal": 0.9534889871109433
+  },
+  "50": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 3.4083566851965723,
+   "dp": 7.893644100007026,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.004516064251782691,
+   "theta_max": 1.0041678203367752,
+   "N_thermal": 1.2863203979267748
+  },
+  "75": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 3.9326474728050353,
+   "dp": 6.069186932761635,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.00619728542538522,
+   "theta_max": 1.0070055589872153,
+   "N_thermal": 1.5005440651786717
+  },
+  "100": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 4.358257925292627,
+   "dp": 5.106309251031553,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.009718254507071535,
+   "theta_max": 1.0050144423889056,
+   "N_thermal": 1.6691618046052974
+  },
+  "125": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 4.739993781873055,
+   "dp": 4.5096344320331285,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.01509054835045705,
+   "theta_max": 1.0,
+   "N_thermal": 1.818027978443948
+  },
+  "150": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 5.104431589277576,
+   "dp": 4.11027502159169,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.01914222968599172,
+   "theta_max": 1.000927026616044,
+   "N_thermal": 1.9590733162278586
+  },
+  "175": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 5.461525445139983,
+   "dp": 3.8320148184413005,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.02228512241244835,
+   "theta_max": 1.0020607104875503,
+   "N_thermal": 2.0974990383443246
+  },
+  "200": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 5.814542843721962,
+   "dp": 3.6340516522623534,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.024554460520224874,
+   "theta_max": 1.001362762932401,
+   "N_thermal": 2.2359756241883972
+  }
+ },
+ "seconds": 89.98151365499507,
+ "reached_Re": 200,
+ "error": "cuDSS batch member 0 failed the residual check"
+}

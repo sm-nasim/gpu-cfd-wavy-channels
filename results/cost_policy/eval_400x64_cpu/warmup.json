@@ -1,0 +1,44 @@
+{
+  "policy": "always",
+  "seconds": 1.1423336379957618,
+  "rebuilds": 1,
+  "pass": true,
+  "cases": [
+    {
+      "Re": 125.99866627335648,
+      "n": 107328,
+      "nnz": 1226748,
+      "seconds": 1.1421845970035065,
+      "configure_seconds": 2.264001523144543e-06,
+      "factor_seconds": 0.8427992069991888,
+      "rebuild": true,
+      "reason": "first or changed sparsity",
+      "probe_defect": null,
+      "age_before_increment": 0,
+      "rebuild_count": 1,
+      "gmres_info": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correction_seconds": 0.2860049759983667,
+      "cost_prediction": null,
+      "correction_solves": 4,
+      "krylov_callbacks": 15,
+      "callback_scope": "SciPy inner-iteration callbacks",
+      "arnoldi_steps": 15,
+      "equilibrated_relative_residual": 2.425443680944114e-10,
+      "original_relative_residual": 4.501795463566255e-10,
+      "relative_solution_error_vs_direct_CPU": 3.484577465452418e-11,
+      "pass": true,
+      "matrix_CSR_bytes": 10243300,
+      "Metal_GPU_matvec_calls": null,
+      "Metal_GPU_command_seconds": null,
+      "Metal_value_precision_final": null,
+      "Metal_precision_upgrades": 0,
+      "Metal_CSR_bytes": null,
+      "source_folder": "runs/cost_policy/400x64/case_0/thermal_system"
+    }
+  ]
+}

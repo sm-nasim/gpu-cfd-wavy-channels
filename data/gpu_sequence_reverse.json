@@ -1,0 +1,12 @@
+{
+  "description": "Reversed ordering of the same CFD systems; robustness to traversal order, not an independent matrix set.",
+  "systems": [
+    "runs/gpu_sequence/upstream_re120_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re250_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re165_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re160_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re110_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re105_200x32/thermal_system",
+    "runs/gpu_sequence/upstream_re100_200x32/thermal_system"
+  ]
+}

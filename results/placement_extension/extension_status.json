@@ -1,0 +1,28 @@
+{
+  "inlet_assumption": "Fully developed parabolic inflow, explicitly adopted by user; not a confirmed reference-author setting.",
+  "stage": "First local fixed-power budget; bounded comparison, not global optimization.",
+  "target_power_hat": 6000000.0,
+  "temperature_scale": "theta_Q=k_fluid*(T-Tin)/Q_per_depth",
+  "finest_nx": 600,
+  "grids_checked": [
+    200,
+    400,
+    600
+  ],
+  "mesh_change_peak_percent": {
+    "straight": 0.007479163001877787,
+    "I": 0.09066535340026549,
+    "upstream": 0.21747038163574262,
+    "central": 0.2096681339099904,
+    "downstream": 0.22065545952945076
+  },
+  "best_of_translated_layouts": "upstream",
+  "peak_reduction_vs_worst_translated_percent": 12.4714029998922,
+  "translated_layout_ranking_largest_gap_exceeds_mesh_changes": true,
+  "straight_baseline_has_lowest_peak": true,
+  "max_power_error_percent": 0.2954439818008803,
+  "max_mass_imbalance": 2.886579864025407e-14,
+  "max_energy_imbalance": 1.8088621035634016e-10,
+  "max_total_heat_normalization_error": 2.043509805815802e-10,
+  "GPU_runs": false
+}

@@ -1,0 +1,13 @@
+{
+  "title": "GPU-Accelerated CFD Analysis and Thermohydraulic Optimization of Partially Corrugated Channels",
+  "authorization": "User instructed: I dont know just assume it and work on it",
+  "inlet_profile": "fully developed parabolic",
+  "inlet_equation": "u/Umean=1.5*(1-(y/L)^2), v=0",
+  "inlet_mean_speed": 1,
+  "reference_discrepancy": "Paper Equation 7 prints a uniform inlet. The adopted profile is an explicit project assumption, not a confirmed author setting.",
+  "validation_basis": "Selected published alpha=0.4, Pr=6.93 results reproduced under the declared inlet assumption; three Table 1 Nu errors below 0.5%",
+  "extension": "Translate two equal 4L corrugated blocks at fixed separation; compare cooling at matched pumping power and fixed total heat per unit depth",
+  "extension_temperature_scale": "theta_Q=k_fluid*(T-Tin)/Q_per_depth",
+  "extension_power_scale": "P_hat=Re^3*delta_p_star*flow_star, at fixed L,rho,nu",
+  "gpu_status": "Custom persistent Metal sparse kernels, guarded half storage and residual-based reuse passed local CPU-reference checks. Sequence reuse improves local GPU workflow by 29.88%; half kernel is 21.58% faster and uses 23.95% less sparse matrix memory, but full half solves and the GPU-vs-CPU caching comparison show no hardware-wide speedup. CUDA/Jetstream2 execution prepared, pending instance SSH destination."
+}

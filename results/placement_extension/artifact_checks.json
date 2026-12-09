@@ -1,0 +1,8 @@
+{
+  "report_integrity": "PASS",
+  "matched_cases": 15,
+  "grids_per_layout": 3,
+  "independent_thermal_check": "PASS",
+  "original_isothermal_regression": "PASS (Nu identical)",
+  "CPU_only": true
+}

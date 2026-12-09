@@ -1,0 +1,22 @@
+{
+  "recommended_gap": "Objective-dependent axial placement of a fixed amount of partial corrugation at directly matched pumping power and total heating.",
+  "novelty_claim": "Controlled extension of the reference; targeted literature review does not establish a worldwide first.",
+  "existing_evidence": {
+    "power_hat": 6000000.0,
+    "peak_best_translated": "upstream",
+    "mean_best_translated": "downstream",
+    "upstream_peak_reduction_vs_downstream_percent": 12.4714029998922,
+    "downstream_mean_reduction_vs_upstream_percent": 7.1286477724326724,
+    "last_mean_mesh_change_percent": {
+      "straight": 1.637246733743325e-05,
+      "I": 0.08256671018853634,
+      "upstream": 0.07439782642424397,
+      "central": 0.06567755166138056,
+      "downstream": 0.05604757402575267
+    },
+    "straight_dominates_tested_designs": true
+  },
+  "plan": "Five translation candidates at three power budgets, with straight and published Case I benchmarks: 21 final operating points.",
+  "inlet": "Adopted developed profile; reference discrepancy retained.",
+  "new_CFD_runs_for_this_review": 0
+}

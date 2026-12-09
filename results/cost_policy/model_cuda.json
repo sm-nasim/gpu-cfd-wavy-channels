@@ -1,0 +1,52 @@
+{
+  "backend": "cuda",
+  "intercept": -0.49381041880328297,
+  "slope": 1.5265668559928256,
+  "calibration_sha256": "b0217fbfa2baf4af5926ae9cc296d5757219eda57e03159afa79d8e069e64ede",
+  "calibration_pairs": [
+    {
+      "Re": 105.0,
+      "defect": 0.13962584372877504,
+      "work_ratio": 1.0,
+      "fresh_steps": 60,
+      "stale_steps": 60
+    },
+    {
+      "Re": 110.0,
+      "defect": 0.18774552703884628,
+      "work_ratio": 1.0,
+      "fresh_steps": 60,
+      "stale_steps": 60
+    },
+    {
+      "Re": 160.0,
+      "defect": 1.0084059815810145,
+      "work_ratio": 1.0,
+      "fresh_steps": 60,
+      "stale_steps": 60
+    },
+    {
+      "Re": 165.0,
+      "defect": 1.180430032922143,
+      "work_ratio": 1.0,
+      "fresh_steps": 60,
+      "stale_steps": 60
+    },
+    {
+      "Re": 250.0,
+      "defect": 2.9097320560680435,
+      "work_ratio": 9.0,
+      "fresh_steps": 60,
+      "stale_steps": 540
+    },
+    {
+      "Re": 120.0,
+      "defect": 0.26756961309279803,
+      "work_ratio": 1.0,
+      "fresh_steps": 60,
+      "stale_steps": 60
+    }
+  ],
+  "predictor": "exp(intercept + slope*log(1+defect)), clipped to [1,12]",
+  "decision": "Rebuild if predicted added correction time exceeds recent fresh setup time"
+}

@@ -1,0 +1,138 @@
+{
+  "research_question": "At fixed corrugation amount, spacing, total heating and pumping power, does preferred axial placement differ between peak and mean wall-temperature objectives, and depend on power budget?",
+  "novelty_scope": "Controlled extension of supplied reference; no claim of worldwide first.",
+  "adopted_inlet": "Developed parabolic, as authorized; retain printed-inlet discrepancy.",
+  "alpha": 0.4,
+  "Pr": 6.93,
+  "period_L": 2,
+  "heated_interval_L": [
+    1,
+    20
+  ],
+  "flow_domain_x_L": [
+    0,
+    25
+  ],
+  "layouts": [
+    {
+      "name": "upstream",
+      "translation_delta_L": 0,
+      "blocks_L": [
+        [
+          1,
+          5
+        ],
+        [
+          8,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "shift2",
+      "translation_delta_L": 2,
+      "blocks_L": [
+        [
+          3,
+          7
+        ],
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "central",
+      "translation_delta_L": 4,
+      "blocks_L": [
+        [
+          5,
+          9
+        ],
+        [
+          12,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "shift6",
+      "translation_delta_L": 6,
+      "blocks_L": [
+        [
+          7,
+          11
+        ],
+        [
+          14,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "downstream",
+      "translation_delta_L": 8,
+      "blocks_L": [
+        [
+          9,
+          13
+        ],
+        [
+          16,
+          20
+        ]
+      ]
+    }
+  ],
+  "benchmarks": {
+    "straight": [],
+    "published_I": [
+      [
+        1,
+        5
+      ],
+      [
+        16,
+        20
+      ]
+    ]
+  },
+  "power_budgets": [
+    {
+      "label": "low",
+      "power_hat": 1500000,
+      "straight_reference_Re": 100
+    },
+    {
+      "label": "middle",
+      "power_hat": 6000000,
+      "straight_reference_Re": 200
+    },
+    {
+      "label": "high",
+      "power_hat": 13500000,
+      "straight_reference_Re": 300
+    }
+  ],
+  "power_formula": "Re^3 * delta_p_star * flow_star, with fixed physical L,rho,nu",
+  "power_match_tolerance_percent": 0.3,
+  "heating": "Fixed total heat per unit depth; uniform flux over each actual heated wall area",
+  "objectives": [
+    "peak heated-wall theta_Q",
+    "arc-length-mean heated-wall theta_Q"
+  ],
+  "completed": "All 21 operating points on 200x32 and 400x64; original five middle-budget layouts also have 600x96 results. Supplementary GPR held-out tests and one independent CFD confirmation completed.",
+  "pending_implementation": [
+    "Further finest-grid checks before claiming close new physical rankings",
+    "Jetstream2 CUDA measurements after SSH destination/login and GPU allocation are supplied"
+  ],
+  "final_operating_points": 21,
+  "initial_meshes": [
+    "200x32",
+    "400x64"
+  ],
+  "confirmation_mesh": "600x96 for selected and rival cases; broaden if numerical sensitivity requires it",
+  "gpu_scope": "Primary GPU contribution: persistent custom Metal CSR kernels, guarded coefficient compression and residual-based preconditioner reuse. CUDA path prepared; remote execution pending.",
+  "primary_contribution_document": "docs/gpu_reuse_research_contribution.md"
+}

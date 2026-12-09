@@ -1,0 +1,11 @@
+{
+  "scope": "Host-side cProfile wall time for one CUDA forward always sequence plus warmup and preprocessing",
+  "device": "GRID A100X-10C",
+  "profile_total_seconds": 38.568944649000045,
+  "triangular_analysis_calls": 1024,
+  "triangular_analysis_host_seconds": 33.9157743,
+  "triangular_analysis_fraction": 0.8793544808823105,
+  "timed_sequence_seconds": 31.592787681998743,
+  "all_timed_cases_passed": true,
+  "source_sha256": "98e45758c6ffbe9e6fe8e7babe05bee9370bf0c2e98dfb8ddcbd831c872c7103"
+}

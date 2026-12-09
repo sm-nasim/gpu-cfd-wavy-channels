@@ -1,0 +1,42 @@
+{
+  "policy": "always",
+  "seconds": 0.23422836600002483,
+  "rebuilds": 1,
+  "pass": true,
+  "cases": [
+    {
+      "Re": 100.0,
+      "n": 28600,
+      "nnz": 324956,
+      "seconds": 0.23413166400041519,
+      "configure_seconds": 4.15700014855247e-06,
+      "factor_seconds": 0.16945589599981759,
+      "rebuild": true,
+      "reason": "first or changed sparsity",
+      "probe_defect": null,
+      "age_before_increment": 0,
+      "rebuild_count": 1,
+      "gmres_info": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correction_solves": 4,
+      "krylov_callbacks": 9,
+      "callback_scope": "SciPy inner-iteration callbacks",
+      "arnoldi_steps": 9,
+      "equilibrated_relative_residual": 2.977676342645738e-11,
+      "original_relative_residual": 7.470967100265472e-11,
+      "relative_solution_error_vs_direct_CPU": 2.7718180698365814e-12,
+      "pass": true,
+      "matrix_CSR_bytes": 2714052,
+      "Metal_GPU_matvec_calls": null,
+      "Metal_GPU_command_seconds": null,
+      "Metal_value_precision_final": null,
+      "Metal_precision_upgrades": 0,
+      "Metal_CSR_bytes": null,
+      "source_folder": "runs/gpu_sequence/upstream_re100_200x32/thermal_system"
+    }
+  ]
+}

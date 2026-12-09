@@ -1,0 +1,59 @@
+{
+  "scope": "Supplementary two-input design surrogate; not the main GPU contribution.",
+  "features": [
+    "delta/L",
+    "log(power_hat)"
+  ],
+  "training_mesh": "Consistent 400x64 CFD results",
+  "splits_predefined": true,
+  "test_data_used_in_fit_or_scaling": false,
+  "evaluation": [
+    {
+      "target": "theta_peak",
+      "split": "unseen_placements",
+      "training_points": 9,
+      "test_points": 6,
+      "mean_abs_relative_error_percent": 0.5768606353506123,
+      "max_abs_relative_error_percent": 2.952186340533247,
+      "linear_interpolation_mean_error_percent": 0.5491726305299797,
+      "model_95_interval_empirical_coverage": 0.8333333333333334,
+      "interval_scope": "GP posterior interval only; not a bound on CFD discretization error."
+    },
+    {
+      "target": "theta_peak",
+      "split": "unseen_middle_power",
+      "training_points": 10,
+      "test_points": 5,
+      "mean_abs_relative_error_percent": 9.328454373769807,
+      "max_abs_relative_error_percent": 16.694748765830504,
+      "linear_interpolation_mean_error_percent": 2.5385062295001104,
+      "model_95_interval_empirical_coverage": 1.0,
+      "interval_scope": "GP posterior interval only; not a bound on CFD discretization error."
+    },
+    {
+      "target": "theta_mean",
+      "split": "unseen_placements",
+      "training_points": 9,
+      "test_points": 6,
+      "mean_abs_relative_error_percent": 0.6434994260606341,
+      "max_abs_relative_error_percent": 1.926149674534905,
+      "linear_interpolation_mean_error_percent": 0.5673609151060836,
+      "model_95_interval_empirical_coverage": 0.16666666666666666,
+      "interval_scope": "GP posterior interval only; not a bound on CFD discretization error."
+    },
+    {
+      "target": "theta_mean",
+      "split": "unseen_middle_power",
+      "training_points": 10,
+      "test_points": 5,
+      "mean_abs_relative_error_percent": 5.705710476703784,
+      "max_abs_relative_error_percent": 10.543049617991906,
+      "linear_interpolation_mean_error_percent": 1.4164209310718823,
+      "model_95_interval_empirical_coverage": 1.0,
+      "interval_scope": "GP posterior interval only; not a bound on CFD discretization error."
+    }
+  ],
+  "CFD_case_count_for_training": 15,
+  "simulation_savings_claimed": false,
+  "confirmation": "Predictions frozen for delta=1, power_hat=3375000 before independent CFD confirmation."
+}

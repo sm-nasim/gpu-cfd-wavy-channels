@@ -1,0 +1,90 @@
+{
+ "length": 35.0,
+ "layout": "I",
+ "alpha": 0.6,
+ "results": {
+  "25": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 2.6460649956010873,
+   "dp": 11.855392599423705,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.0012268362349166359,
+   "theta_max": 1.0003600289677108,
+   "N_thermal": 1.2191206060989155
+  },
+  "50": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 3.4083566851965648,
+   "dp": 7.300085157092995,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.004516064251782475,
+   "theta_max": 1.004167820336782,
+   "N_thermal": 1.6297059572663102
+  },
+  "75": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 3.9326474728051806,
+   "dp": 5.710235195445091,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.006197285425385218,
+   "theta_max": 1.007005558987211,
+   "N_thermal": 1.8976623473906686
+  },
+  "100": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 4.358257925302956,
+   "dp": 4.908978693840284,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.00971825450707128,
+   "theta_max": 1.0050144423886316,
+   "N_thermal": 2.111807151924478
+  },
+  "125": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 4.739993783044075,
+   "dp": 4.446327435536222,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.015090548350444594,
+   "theta_max": 1.0,
+   "N_thermal": 2.302127430620864
+  },
+  "150": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 5.104431599757441,
+   "dp": 4.161268862621146,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.019142229680582004,
+   "theta_max": 1.0009270286470888,
+   "N_thermal": 2.482648864049272
+  },
+  "175": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 5.461525408024233,
+   "dp": 3.9787761255817435,
+   "outlet_backflow_fraction": 0.0,
+   "theta_min": -0.022285122412940905,
+   "theta_max": 1.0020607142005695,
+   "N_thermal": 2.6595164363999038
+  },
+  "200": {
+   "wall_mean": 1.0,
+   "wall_peak": 1.0,
+   "Nu": 5.814450401915019,
+   "dp": 3.8684908079593425,
+   "outlet_backflow_fraction": 0.2153846153846154,
+   "theta_min": -0.024554460972144074,
+   "theta_max": 1.001362995988236,
+   "N_thermal": 2.8359579064006706
+  }
+ },
+ "seconds": 128.32349090700154,
+ "reached_Re": 200,
+ "error": "batched Newton did not converge: [0.00732047]"
+}

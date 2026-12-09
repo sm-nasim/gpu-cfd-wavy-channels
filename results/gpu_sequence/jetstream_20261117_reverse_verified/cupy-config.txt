@@ -1,0 +1,34 @@
+Verified 21 CFD input files
+GMRES (A, b, x0=None, *, rtol=1e-05, atol=0.0, restart=None, maxiter=None, M=None, callback=None, callback_type=None)
+spilu (A, drop_tol=None, fill_factor=None, drop_rule=None, permc_spec=None, diag_pivot_thresh=None, relax=None, panel_size=None, options={})
+OS                           : Linux-6.12.0-211.74.1.el10_2.x86_64-x86_64-with-glibc2.39
+Python Version               : 3.12.16
+CuPy Version                 : 14.2.0
+CuPy Platform                : NVIDIA CUDA
+NumPy Version                : 2.5.5
+SciPy Version                : 1.16.3
+Cython Build Version         : 3.2.4
+Cython Runtime Version       : None
+CUDA Root                    : None
+NVCC PATH                    : None
+CUDA Build Version           : 12090
+CUDA Driver Version          : 13000
+CUDA Runtime Version         : 12090 (linked to CuPy) / 12090 (locally installed)
+CUDA Extra Include Dirs      : ['/home/exouser/GPU_Projects/GPU/Project/.venv-hpc/lib/python3.12/site-packages/nvidia/cuda_runtime/include']
+cuBLAS Version               : (available)
+cuFFT Version                : 11401
+cuRAND Version               : 10310
+cuSOLVER Version             : (11, 7, 5)
+cuSPARSE Version             : (available)
+NVRTC Version                : (12, 9)
+Thrust Version               : 300102
+CUB Build Version            : 300102
+Jitify Build Version         : <unknown>
+NCCL Build Version           : (not loaded; try `import cupy.cuda.nccl` first)
+NCCL Runtime Version         : (not loaded; try `import cupy.cuda.nccl` first)
+cuTENSOR Version             : None
+cuSPARSELt Build Version     : None
+Device 0 Name                : GRID A100X-10C
+Device 0 Compute Capability  : 80
+Device 0 PCI Bus ID          : 0000:04:00.0
+CUDA execution check: 14

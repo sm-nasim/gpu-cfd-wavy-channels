@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite this repository and the original study it validates against."
+title: "GPU-Accelerated CFD of Partially Wavy Cooling Channels"
+authors:
+  - family-names: "Uddin"
+    given-names: "SM Nasim"
+type: software
+references:
+  - type: article
+    title: "On the corrugation effect on thermo-fluids characteristics and entropy generation in channels equipped with wavy and straight sections"
+    authors:
+      - family-names: "Al-Daamee"
+        given-names: "F. Q."
+      - family-names: "Hamza"
+        given-names: "N. H."
+      - family-names: "Khoshvaght-Aliabadi"
+        given-names: "M."
+    journal: "Journal of Engineering Research"
+    volume: 13
+    start: 1785
+    end: 1797
+    year: 2025
+    doi: "10.1016/j.jer.2024.05.021"

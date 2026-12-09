@@ -1,0 +1,27 @@
+{
+  "completed_operating_points": 21,
+  "mesh_levels_per_point": 2,
+  "rankings_screening": [
+    {
+      "budget": "low",
+      "best_peak": "upstream",
+      "best_mean": "downstream",
+      "straight_peak": 0.008697141355157933
+    },
+    {
+      "budget": "middle",
+      "best_peak": "upstream",
+      "best_mean": "downstream",
+      "straight_peak": 0.006859216604156277
+    },
+    {
+      "budget": "high",
+      "best_peak": "upstream",
+      "best_mean": "downstream",
+      "straight_peak": 0.00597524569072225
+    }
+  ],
+  "scope": "Consistent 400x64 screening dataset; selected 600x96 confirmations reported separately. Not all 21 cases are finest-grid validated.",
+  "inlet": "Adopted developed parabolic inflow",
+  "GPU_for_these_flow_runs": false
+}

@@ -1,0 +1,228 @@
+{
+ "gpu": "GRID A100X-10C, 10240 MiB",
+ "sweep": {
+  "seconds": 6.7853303369997775,
+  "results": {
+   "5": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 1.3276406947559767,
+    "dp": 29.543451121106692,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -1.1020261835060293e-13,
+    "theta_max": 1.0,
+    "N_thermal": 0.6415836655512676
+   },
+   "25": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 2.496340978935594,
+    "dp": 6.747862979483709,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.0001686642895719379,
+    "theta_max": 1.0,
+    "N_thermal": 1.5800415308141849
+   },
+   "50": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 3.196091446125397,
+    "dp": 3.771534295504068,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.0010695388218107584,
+    "theta_max": 1.0,
+    "N_thermal": 2.061081267984003
+   },
+   "100": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 4.215659150033175,
+    "dp": 2.292493285385582,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.0030665191897472177,
+    "theta_max": 1.000987220139116,
+    "N_thermal": 2.7266690291628763
+   },
+   "150": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.015922419827758,
+    "dp": 1.8304653163592473,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.005018700381596101,
+    "theta_max": 1.00315827442757,
+    "N_thermal": 3.2440797393793095
+   },
+   "200": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.683768397059271,
+    "dp": 1.6139859915202013,
+    "outlet_backflow_fraction": 0.0,
+    "theta_min": -0.007908484025263477,
+    "theta_max": 1.0056876434480566,
+    "N_thermal": 3.673853702070874
+   },
+   "250": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.260434025940754,
+    "dp": 1.4901030915220783,
+    "outlet_backflow_fraction": 0.2153846153846154,
+    "theta_min": -0.012510678164988796,
+    "theta_max": 1.0077682676515531,
+    "N_thermal": 4.043681621811892
+   },
+   "400": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 7.6706285499133084,
+    "dp": 1.3129291720249783,
+    "outlet_backflow_fraction": 0.4,
+    "theta_min": -0.020944778041591842,
+    "theta_max": 1.0191249886225158,
+    "N_thermal": 4.946698910481521
+   }
+  },
+  "log": [
+   [
+    1.8795320209997044,
+    "mesh 400x64: 53248 triangles, 242019 flow unknowns, 107457 temperature unknowns"
+   ],
+   [
+    2.049780140999701,
+    "Case III, alpha = 0.4: mesh morphed, GPU assembly kernels ready"
+   ],
+   [
+    4.502788293999856,
+    "Re =   5   Newton + energy solve  2.45 s   Nu = 1.328   dp* = 29.543"
+   ],
+   [
+    4.819100506999803,
+    "Re =  25   Newton + energy solve  0.32 s   Nu = 2.496   dp* = 6.748"
+   ],
+   [
+    5.134016685999995,
+    "Re =  50   Newton + energy solve  0.31 s   Nu = 3.196   dp* = 3.772"
+   ],
+   [
+    5.443968949000009,
+    "Re = 100   Newton + energy solve  0.31 s   Nu = 4.216   dp* = 2.292"
+   ],
+   [
+    5.753646794999895,
+    "Re = 150   Newton + energy solve  0.31 s   Nu = 5.016   dp* = 1.830"
+   ],
+   [
+    6.065522718000011,
+    "Re = 200   Newton + energy solve  0.31 s   Nu = 5.684   dp* = 1.614"
+   ],
+   [
+    6.375456685999779,
+    "Re = 250   Newton + energy solve  0.31 s   Nu = 6.260   dp* = 1.490"
+   ],
+   [
+    6.771425863999866,
+    "Re = 400   Newton + energy solve  0.40 s   Nu = 7.671   dp* = 1.313"
+   ],
+   [
+    6.7853361879997465,
+    "done: 8 Reynolds numbers in 6.8 s (assembly + cuDSS solves, data resident on the GPU)"
+   ]
+  ]
+ },
+ "branch": {
+  "seconds": 73.56705447599961,
+  "Re": 200.0,
+  "growth_sym": 0.2460411851338934,
+  "growth_asym": -0.18281180883456088,
+  "outputs": {
+   "symmetric": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 5.778107505620325,
+    "dp": 4.697846945769827,
+    "outlet_backflow_fraction": 0.5846153846153846,
+    "theta_min": -0.0245544604631034,
+    "theta_max": 1.0013627334781183,
+    "N_thermal": 3.8378809875941404
+   },
+   "asymmetric": {
+    "wall_mean": 1.0,
+    "wall_peak": 1.0,
+    "Nu": 6.438591512937433,
+    "dp": 4.97095756338791,
+    "outlet_backflow_fraction": 0.4153846153846154,
+    "theta_min": -0.024555830140712828,
+    "theta_max": 1.0218478937887416,
+    "N_thermal": 4.319200892622033
+   }
+  },
+  "log": [
+   [
+    1.5076711669998986,
+    "Case I, alpha = 0.6, Re = 200 (paper reports the symmetric steady flow)"
+   ],
+   [
+    10.357849592999628,
+    "symmetric Newton solution: asymmetry 1.2e-03, leading growth rate +0.246  -> UNSTABLE"
+   ],
+   [
+    18.58649311499994,
+    "kick 1% along the unstable eigenmode at Re = 70, implicit time stepping (M/dt + J) d = -R ..."
+   ],
+   [
+    18.602072487999976,
+    "   Re =    70  t =      0   |R| = 1.1e-04   asymmetry = 0.002"
+   ],
+   [
+    27.371245093999732,
+    "   Re =    70  t =    100   |R| = 3.4e-06   asymmetry = 0.081"
+   ],
+   [
+    30.440905948999898,
+    "   Re =    70  t =    200   |R| = 2.3e-05   asymmetry = 0.081"
+   ],
+   [
+    32.63629736799976,
+    "   Re =    70  t =    300   |R| = 1.1e-03   asymmetry = 0.080"
+   ],
+   [
+    34.81832071699955,
+    "   Re =    70  t =    400   |R| = 1.9e-06   asymmetry = 0.080"
+   ],
+   [
+    36.31358066799976,
+    "   Re =   100  t =      0   |R| = 2.0e-02   asymmetry = 0.080"
+   ],
+   [
+    45.00171303599973,
+    "   Re =   100  t =    100   |R| = 4.6e-06   asymmetry = 0.099"
+   ],
+   [
+    48.32656267199991,
+    "   Re =   150  t =      0   |R| = 1.9e-02   asymmetry = 0.099"
+   ],
+   [
+    56.16604254599997,
+    "   Re =   150  t =    101   |R| = 1.6e-08   asymmetry = 0.110"
+   ],
+   [
+    56.266395330999785,
+    "   Re =   200  t =      0   |R| = 1.1e-02   asymmetry = 0.110"
+   ],
+   [
+    72.8076474139998,
+    "asymmetric solution: asymmetry 0.114, leading growth rate -0.183  -> stable"
+   ],
+   [
+    73.56705310299958,
+    "Nu symmetric 5.778   Nu asymmetric 6.439   (+11.4%)"
+   ],
+   [
+    73.56705632899957,
+    "done in 74 s on the GPU"
+   ]
+  ]
+ }
+}
